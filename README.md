@@ -1,7 +1,6 @@
-# flychess
+# Flychess
 
-Flychess is a reproducible research project for sparse recurrent graph policies
-that play chess and are evaluated against [Stockfish](https://stockfishchess.org/).
+Flychess is a research project on sparse recurrent chess policies. FlyNet is trained from random initialization on move and value labels produced by [Stockfish](https://stockfishchess.org/). The published checkpoint measures agreement with that teacher, not head-to-head playing strength.
 
 ## Current status
 
@@ -41,23 +40,23 @@ clearly isolated comparison path in [the comparison runtime note](docs/chessfly-
 
 ## Run the source checks
 
-Use the shared Python environment required by this workspace:
+From a Python virtual environment, install the development dependencies and run the test suite:
 
 ```bash
-~/.venv/bin/python -m pip install -e '.[dev]'
-~/.venv/bin/python -m pytest -q
+python -m pip install -e '.[dev]'
+python -m pytest -q
 ```
 
 Run the existing dependency-light baseline locally:
 
 ```bash
-~/.venv/bin/flychess --depth 3 --max-plies 40
+flychess --depth 3 --max-plies 40
 ```
 
 Serve the browser UI:
 
 ```bash
-~/.venv/bin/python -m flychess.web
+python -m flychess.web
 ```
 
 The server binds to `127.0.0.1` by default. The browser follows a bounded run
@@ -178,14 +177,14 @@ improvement. Training loss or a single demonstration is not sufficient.
 Record a replayable baseline game:
 
 ```bash
-~/.venv/bin/flychess --depth 3 --max-plies 40 \
+flychess --depth 3 --max-plies 40 \
   --record runs/game.jsonl --result runs/result.json
 ```
 
 Run the small JSON edge-list backend:
 
 ```bash
-~/.venv/bin/flychess --connectome examples/tiny-connectome.json \
+flychess --connectome examples/tiny-connectome.json \
   --neural-steps 2 --depth 2 --max-plies 24
 ```
 
