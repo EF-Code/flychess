@@ -1,0 +1,591 @@
+{
+  "protocol": "flynet-equal-material-audit-v1",
+  "torch": "2.7.1+cpu",
+  "roots_before_cross_corpus_filter": 1897,
+  "roots_after_filter": 1897,
+  "pairs": 358,
+  "game_clusters": 170,
+  "min_teacher_gap": 0.2,
+  "median_teacher_gap": 0.5385,
+  "material_only_pair_accuracy": 0.5,
+  "models": {
+    "1701-synthetic": {
+      "pair_accuracy": 0.46089385474860334,
+      "ci95_game_bootstrap": [
+        0.4102544910179641,
+        0.5135945048309178
+      ],
+      "ties": 0,
+      "correct": 165
+    },
+    "1701-human": {
+      "pair_accuracy": 0.4581005586592179,
+      "ci95_game_bootstrap": [
+        0.4066807074755985,
+        0.5138482972136222
+      ],
+      "ties": 0,
+      "correct": 164
+    },
+    "1701-human_residual": {
+      "pair_accuracy": 0.46368715083798884,
+      "ci95_game_bootstrap": [
+        0.4095654586865018,
+        0.5178608527898695
+      ],
+      "ties": 0,
+      "correct": 166,
+      "paired_gain_over_human": 0.00558659217877095,
+      "paired_gain_ci95": [
+        -0.0430130700778643,
+        0.05357262543086939
+      ]
+    },
+    "2083-synthetic": {
+      "pair_accuracy": 0.5195530726256983,
+      "ci95_game_bootstrap": [
+        0.4656478452279979,
+        0.5726599808978031
+      ],
+      "ties": 0,
+      "correct": 186
+    },
+    "2083-human": {
+      "pair_accuracy": 0.4860335195530726,
+      "ci95_game_bootstrap": [
+        0.4391672480897101,
+        0.5344352617079889
+      ],
+      "ties": 0,
+      "correct": 174
+    },
+    "2083-human_residual": {
+      "pair_accuracy": 0.4888268156424581,
+      "ci95_game_bootstrap": [
+        0.4427083333333333,
+        0.5378020208841161
+      ],
+      "ties": 0,
+      "correct": 175,
+      "paired_gain_over_human": 0.002793296089385475,
+      "paired_gain_ci95": [
+        -0.05220481049562682,
+        0.05660510984018386
+      ]
+    }
+  },
+  "material_matches": [
+    {
+      "seed": 1701,
+      "games": [
+        {
+          "opening": "middle-01",
+          "fly_color": "white",
+          "opponent": "material-only",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3303,
+          "fly_p50_us": 7561,
+          "fly_p95_us": 10395,
+          "pgn_file": "games/material-only-middle-01-white.pgn"
+        },
+        {
+          "opening": "middle-01",
+          "fly_color": "black",
+          "opponent": "material-only",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4939,
+          "fly_p50_us": 9098,
+          "fly_p95_us": 20758,
+          "pgn_file": "games/material-only-middle-01-black.pgn"
+        },
+        {
+          "opening": "middle-02",
+          "fly_color": "white",
+          "opponent": "material-only",
+          "seed": 1701,
+          "status": "win",
+          "termination": "checkmate",
+          "played_plies": 29,
+          "fly_moves": 15,
+          "fly_min_us": 2531,
+          "fly_p50_us": 6144,
+          "fly_p95_us": 8979,
+          "pgn_file": "games/material-only-middle-02-white.pgn"
+        },
+        {
+          "opening": "middle-02",
+          "fly_color": "black",
+          "opponent": "material-only",
+          "seed": 1701,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 58,
+          "fly_moves": 29,
+          "fly_min_us": 2812,
+          "fly_p50_us": 5902,
+          "fly_p95_us": 7173,
+          "pgn_file": "games/material-only-middle-02-black.pgn"
+        },
+        {
+          "opening": "middle-03",
+          "fly_color": "white",
+          "opponent": "material-only",
+          "seed": 1701,
+          "status": "loss",
+          "termination": "checkmate",
+          "played_plies": 87,
+          "fly_moves": 43,
+          "fly_min_us": 4134,
+          "fly_p50_us": 7004,
+          "fly_p95_us": 10352,
+          "pgn_file": "games/material-only-middle-03-white.pgn"
+        },
+        {
+          "opening": "middle-03",
+          "fly_color": "black",
+          "opponent": "material-only",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 6481,
+          "fly_p50_us": 9992,
+          "fly_p95_us": 12007,
+          "pgn_file": "games/material-only-middle-03-black.pgn"
+        },
+        {
+          "opening": "middle-04",
+          "fly_color": "white",
+          "opponent": "material-only",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3250,
+          "fly_p50_us": 6597,
+          "fly_p95_us": 8944,
+          "pgn_file": "games/material-only-middle-04-white.pgn"
+        },
+        {
+          "opening": "middle-04",
+          "fly_color": "black",
+          "opponent": "material-only",
+          "seed": 1701,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 83,
+          "fly_moves": 41,
+          "fly_min_us": 4219,
+          "fly_p50_us": 7055,
+          "fly_p95_us": 9150,
+          "pgn_file": "games/material-only-middle-04-black.pgn"
+        },
+        {
+          "opening": "end-01",
+          "fly_color": "white",
+          "opponent": "material-only",
+          "seed": 1701,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 147,
+          "fly_moves": 74,
+          "fly_min_us": 2474,
+          "fly_p50_us": 6052,
+          "fly_p95_us": 9047,
+          "pgn_file": "games/material-only-end-01-white.pgn"
+        },
+        {
+          "opening": "end-01",
+          "fly_color": "black",
+          "opponent": "material-only",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 1772,
+          "fly_p50_us": 5688,
+          "fly_p95_us": 9893,
+          "pgn_file": "games/material-only-end-01-black.pgn"
+        },
+        {
+          "opening": "end-02",
+          "fly_color": "white",
+          "opponent": "material-only",
+          "seed": 1701,
+          "status": "draw",
+          "termination": "insufficient_material",
+          "played_plies": 108,
+          "fly_moves": 54,
+          "fly_min_us": 2606,
+          "fly_p50_us": 5471,
+          "fly_p95_us": 6848,
+          "pgn_file": "games/material-only-end-02-white.pgn"
+        },
+        {
+          "opening": "end-02",
+          "fly_color": "black",
+          "opponent": "material-only",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 1695,
+          "fly_p50_us": 5296,
+          "fly_p95_us": 8680,
+          "pgn_file": "games/material-only-end-02-black.pgn"
+        },
+        {
+          "opening": "end-03",
+          "fly_color": "white",
+          "opponent": "material-only",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4818,
+          "fly_p50_us": 7477,
+          "fly_p95_us": 9266,
+          "pgn_file": "games/material-only-end-03-white.pgn"
+        },
+        {
+          "opening": "end-03",
+          "fly_color": "black",
+          "opponent": "material-only",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 2327,
+          "fly_p50_us": 6282,
+          "fly_p95_us": 8938,
+          "pgn_file": "games/material-only-end-03-black.pgn"
+        },
+        {
+          "opening": "end-04",
+          "fly_color": "white",
+          "opponent": "material-only",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3716,
+          "fly_p50_us": 6564,
+          "fly_p95_us": 10102,
+          "pgn_file": "games/material-only-end-04-white.pgn"
+        },
+        {
+          "opening": "end-04",
+          "fly_color": "black",
+          "opponent": "material-only",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 1384,
+          "fly_p50_us": 6009,
+          "fly_p95_us": 9455,
+          "pgn_file": "games/material-only-end-04-black.pgn"
+        }
+      ],
+      "wins": 1,
+      "draws": 4,
+      "losses": 1,
+      "unresolved": 10,
+      "score_fraction_lower": 0.1875,
+      "score_fraction_upper": 0.8125
+    },
+    {
+      "seed": 2083,
+      "games": [
+        {
+          "opening": "middle-01",
+          "fly_color": "white",
+          "opponent": "material-only",
+          "seed": 2083,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 122,
+          "fly_moves": 61,
+          "fly_min_us": 6262,
+          "fly_p50_us": 8578,
+          "fly_p95_us": 17396,
+          "pgn_file": "games/material-only-middle-01-white.pgn"
+        },
+        {
+          "opening": "middle-01",
+          "fly_color": "black",
+          "opponent": "material-only",
+          "seed": 2083,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 113,
+          "fly_moves": 56,
+          "fly_min_us": 5969,
+          "fly_p50_us": 7965,
+          "fly_p95_us": 9305,
+          "pgn_file": "games/material-only-middle-01-black.pgn"
+        },
+        {
+          "opening": "middle-02",
+          "fly_color": "white",
+          "opponent": "material-only",
+          "seed": 2083,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 31,
+          "fly_moves": 16,
+          "fly_min_us": 4996,
+          "fly_p50_us": 6163,
+          "fly_p95_us": 8366,
+          "pgn_file": "games/material-only-middle-02-white.pgn"
+        },
+        {
+          "opening": "middle-02",
+          "fly_color": "black",
+          "opponent": "material-only",
+          "seed": 2083,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 70,
+          "fly_moves": 35,
+          "fly_min_us": 2855,
+          "fly_p50_us": 5253,
+          "fly_p95_us": 7525,
+          "pgn_file": "games/material-only-middle-02-black.pgn"
+        },
+        {
+          "opening": "middle-03",
+          "fly_color": "white",
+          "opponent": "material-only",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 1927,
+          "fly_p50_us": 7044,
+          "fly_p95_us": 8979,
+          "pgn_file": "games/material-only-middle-03-white.pgn"
+        },
+        {
+          "opening": "middle-03",
+          "fly_color": "black",
+          "opponent": "material-only",
+          "seed": 2083,
+          "status": "win",
+          "termination": "checkmate",
+          "played_plies": 45,
+          "fly_moves": 23,
+          "fly_min_us": 2387,
+          "fly_p50_us": 5334,
+          "fly_p95_us": 7769,
+          "pgn_file": "games/material-only-middle-03-black.pgn"
+        },
+        {
+          "opening": "middle-04",
+          "fly_color": "white",
+          "opponent": "material-only",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 1842,
+          "fly_p50_us": 6326,
+          "fly_p95_us": 8715,
+          "pgn_file": "games/material-only-middle-04-white.pgn"
+        },
+        {
+          "opening": "middle-04",
+          "fly_color": "black",
+          "opponent": "material-only",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3171,
+          "fly_p50_us": 6967,
+          "fly_p95_us": 9505,
+          "pgn_file": "games/material-only-middle-04-black.pgn"
+        },
+        {
+          "opening": "end-01",
+          "fly_color": "white",
+          "opponent": "material-only",
+          "seed": 2083,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 117,
+          "fly_moves": 59,
+          "fly_min_us": 2738,
+          "fly_p50_us": 5628,
+          "fly_p95_us": 7019,
+          "pgn_file": "games/material-only-end-01-white.pgn"
+        },
+        {
+          "opening": "end-01",
+          "fly_color": "black",
+          "opponent": "material-only",
+          "seed": 2083,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 82,
+          "fly_moves": 41,
+          "fly_min_us": 1856,
+          "fly_p50_us": 4902,
+          "fly_p95_us": 8127,
+          "pgn_file": "games/material-only-end-01-black.pgn"
+        },
+        {
+          "opening": "end-02",
+          "fly_color": "white",
+          "opponent": "material-only",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4244,
+          "fly_p50_us": 6624,
+          "fly_p95_us": 9547,
+          "pgn_file": "games/material-only-end-02-white.pgn"
+        },
+        {
+          "opening": "end-02",
+          "fly_color": "black",
+          "opponent": "material-only",
+          "seed": 2083,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 126,
+          "fly_moves": 63,
+          "fly_min_us": 3529,
+          "fly_p50_us": 6420,
+          "fly_p95_us": 8838,
+          "pgn_file": "games/material-only-end-02-black.pgn"
+        },
+        {
+          "opening": "end-03",
+          "fly_color": "white",
+          "opponent": "material-only",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4610,
+          "fly_p50_us": 6263,
+          "fly_p95_us": 8607,
+          "pgn_file": "games/material-only-end-03-white.pgn"
+        },
+        {
+          "opening": "end-03",
+          "fly_color": "black",
+          "opponent": "material-only",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4025,
+          "fly_p50_us": 5888,
+          "fly_p95_us": 8893,
+          "pgn_file": "games/material-only-end-03-black.pgn"
+        },
+        {
+          "opening": "end-04",
+          "fly_color": "white",
+          "opponent": "material-only",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 2119,
+          "fly_p50_us": 6711,
+          "fly_p95_us": 10139,
+          "pgn_file": "games/material-only-end-04-white.pgn"
+        },
+        {
+          "opening": "end-04",
+          "fly_color": "black",
+          "opponent": "material-only",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3988,
+          "fly_p50_us": 6168,
+          "fly_p95_us": 8260,
+          "pgn_file": "games/material-only-end-04-black.pgn"
+        }
+      ],
+      "wins": 1,
+      "draws": 7,
+      "losses": 0,
+      "unresolved": 8,
+      "score_fraction_lower": 0.28125,
+      "score_fraction_upper": 0.78125
+    }
+  ],
+  "starts": [
+    [
+      "middle-01",
+      "2rqk2r/3nbp2/4p1p1/ppppPn1p/5P2/2PP1NPP/PP2QB2/1K1R1B1R w k - 0 18",
+      539
+    ],
+    [
+      "middle-02",
+      "r3r1k1/ppp1q1p1/3p3p/8/1bPp1Bb1/3Q2P1/PP2B3/R3K1NR w KQ - 2 20",
+      233
+    ],
+    [
+      "middle-03",
+      "r4rk1/ppq2ppp/1npNp1b1/4P3/2P2P2/1P4N1/1P4PP/R2QR1K1 b - - 0 17",
+      617
+    ],
+    [
+      "middle-04",
+      "r4rk1/5pp1/ppn1pn1p/6N1/1b1q3Q/8/PPB2PPP/R1B2RK1 w - - 0 19",
+      706
+    ],
+    [
+      "end-01",
+      "5k2/5N2/1p3Bp1/p1bP1p1p/P4P1P/1P2Q1P1/2q5/6K1 w - - 1 39",
+      429
+    ],
+    [
+      "end-02",
+      "8/6p1/4k3/6p1/4K1P1/4R2P/7r/8 w - - 45 65",
+      1008
+    ],
+    [
+      "end-03",
+      "8/7p/ppb4p/2p1pk2/2P5/1P1NKP2/P5PP/8 b - - 1 27",
+      1424
+    ],
+    [
+      "end-04",
+      "3k4/1R6/4Bp1r/5Kp1/1p3p2/1P6/6P1/4b3 b - - 13 50",
+      326
+    ]
+  ]
+}

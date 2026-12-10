@@ -1,0 +1,103 @@
+{
+  "test_manifest": {
+    "month": "2013-03",
+    "archive_sha256": "89da64fc3c1fe3bfd571d7f626232189f3259aa728b46ea81e5cb8f3fdb34b9e",
+    "engine_sha256": "6b087694916228c905a5e14db74cca8c7e5643602226af1fa5d42353c455b9f9",
+    "dataset_sha256": "e15aaa6581fdb4086f02d8019fd78a84289ca31aa149114aaa81507d01212a4f",
+    "games_requested": 360,
+    "positions_per_game": 5,
+    "roots": 1784,
+    "equal_inventory_candidates": 1757,
+    "labeled_pairs": 500,
+    "proposal_nodes": 4096,
+    "proposal_multipv": 5,
+    "deep_nodes": 65536,
+    "deep_multipv": 2,
+    "minimum_wdl_gap": 0.12
+  },
+  "width_four_pair_availability": {
+    "both": 48,
+    "teacher_better_only": 47,
+    "other_only": 46,
+    "neither": 356
+  },
+  "test_roots_after_dedup": 1774,
+  "test_pairs": 497,
+  "test_games_with_pairs": 270,
+  "bootstrap": {
+    "unit": "archive game",
+    "replicates": 5000
+  },
+  "runs": [
+    {
+      "seed": 1701,
+      "accuracy": {
+        "material": 0.5,
+        "calibrated": 0.5171026156941649,
+        "ranked": 0.5472837022132797
+      },
+      "intervals": {
+        "calibrated": [
+          0.47083312374245473,
+          0.5648743025675728
+        ],
+        "ranked": [
+          0.5029123396743723,
+          0.5913597631836953
+        ],
+        "delta_vs_material": [
+          0.0029123396743723122,
+          0.09135976318369535
+        ],
+        "delta_vs_calibrated": [
+          -0.011811023622047244,
+          0.07128673261565313
+        ]
+      },
+      "deltas": {
+        "delta_vs_material": 0.047283702213279676,
+        "delta_vs_calibrated": 0.030181086519114688
+      },
+      "child_wdl_mae": {
+        "material": 0.5070697069168091,
+        "calibrated": 0.502853274345398,
+        "ranked": 0.5064324140548706
+      }
+    },
+    {
+      "seed": 2083,
+      "accuracy": {
+        "material": 0.5,
+        "calibrated": 0.48893360160965793,
+        "ranked": 0.5251509054325956
+      },
+      "intervals": {
+        "calibrated": [
+          0.44356395720217184,
+          0.5344476639550788
+        ],
+        "ranked": [
+          0.48249027237354086,
+          0.5689999610235222
+        ],
+        "delta_vs_material": [
+          -0.017509727626459144,
+          0.06899996102352228
+        ],
+        "delta_vs_calibrated": [
+          -0.007889936150805717,
+          0.07933438638711841
+        ]
+      },
+      "deltas": {
+        "delta_vs_material": 0.025150905432595575,
+        "delta_vs_calibrated": 0.03621730382293763
+      },
+      "child_wdl_mae": {
+        "material": 0.5070697069168091,
+        "calibrated": 0.5039291381835938,
+        "ranked": 0.507771372795105
+      }
+    }
+  ]
+}

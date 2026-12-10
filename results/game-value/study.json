@@ -1,0 +1,1852 @@
+{
+  "protocol": "flynet-human-position-study-v1",
+  "colab": false,
+  "torch": "2.7.1+cpu",
+  "synthetic_sha256": "4fad3ca7e4af1453c8785d433d1f2edce2d81189c3a3292b4132a4100462517f",
+  "human_sha256": "4aeab083aff7e58fef6a315b44470ca341e1e2f789b9d0ef09df60cbe820f0e3",
+  "synthetic_source": {
+    "positions": 3840,
+    "games": 480,
+    "candidates": 11480,
+    "positions_by_split": {
+      "test": 336,
+      "train": 3144,
+      "validation": 360
+    }
+  },
+  "human_source": {
+    "positions": 5080,
+    "games": 640,
+    "candidates": 15020,
+    "positions_by_split": {
+      "train": 4014,
+      "validation": 541,
+      "test": 525
+    }
+  },
+  "training_positions_per_arm": 3144,
+  "steps": 384,
+  "batch": 64,
+  "plies": 160,
+  "starts": [
+    [
+      "middle-01",
+      "r3k2r/1bp1qpp1/p4n1p/1p2p3/4P3/P1NPQN1P/1P3PP1/R3R1K1 b kq - 0 16",
+      1257
+    ],
+    [
+      "middle-02",
+      "r4rk1/pp3ppp/3q4/4N2n/3Pp3/7P/PP3PP1/R2Q1RK1 b - - 1 18",
+      66
+    ],
+    [
+      "middle-03",
+      "2rr4/5ppk/4pn1p/p1q1p3/Pp2P3/1P3PNP/2P1Q1P1/2R1R1K1 w - - 0 29",
+      2105
+    ],
+    [
+      "middle-04",
+      "1r3rk1/2qbbpp1/2nppn1p/2p5/1pB1P3/2PP1NNP/1P3PP1/R1BQR1K1 b - - 1 17",
+      109
+    ],
+    [
+      "middle-05",
+      "2r2rk1/p1q1bppp/bp2pn2/2n5/2PB4/3BPN2/P1Q1NPPP/2RR2K1 w - - 3 16",
+      3465
+    ],
+    [
+      "middle-06",
+      "2r1k3/1R1b1pp1/2p3np/2Pp4/3PpP2/2N1B2P/5PP1/6K1 w - - 3 27",
+      2996
+    ],
+    [
+      "end-01",
+      "5rk1/1p1n2p1/p2p3p/8/3P4/2P1B3/PP3K1P/R7 w - - 1 25",
+      2163
+    ],
+    [
+      "end-02",
+      "8/p7/1p5p/2p1k1p1/2P1P1PP/4K3/P7/8 w - - 0 52",
+      89
+    ],
+    [
+      "end-03",
+      "2k3r1/2b2pp1/Q3p2p/p1Pr3P/8/4B3/2K2PP1/8 b - - 3 39",
+      2507
+    ],
+    [
+      "end-04",
+      "8/2b5/p3N3/7p/P3pp2/8/4KPk1/8 w - - 0 49",
+      1424
+    ],
+    [
+      "end-05",
+      "6k1/5ppp/1p2pbb1/1N6/1B6/1P2PP2/r5PP/4R1K1 b - - 1 25",
+      3332
+    ],
+    [
+      "end-06",
+      "2kr4/pp1r4/5p2/2p2b2/8/2P2P2/P2N2PP/R2KR3 w - - 3 25",
+      3512
+    ]
+  ],
+  "test_positions": 525,
+  "values": {
+    "1701-synthetic": {
+      "seed": 1701,
+      "arm": "synthetic",
+      "wall_seconds": 0.55,
+      "parameters": 32491,
+      "checkpoint_sha256": "63569aacec58d14a28ae0146a56f6d81150d5e24c7e278046b2910300fa15cf2",
+      "validation": {
+        "mae": 0.7729819416999817,
+        "mse": 0.8086689114570618,
+        "tactical_pairs": 141,
+        "tactical_correct": 81
+      },
+      "test": {
+        "mae": 0.7483110427856445,
+        "mse": 0.8067022562026978,
+        "tactical_pairs": 129,
+        "tactical_correct": 63
+      }
+    },
+    "1701-human": {
+      "seed": 1701,
+      "arm": "human",
+      "wall_seconds": 0.528,
+      "parameters": 32491,
+      "checkpoint_sha256": "d8f6a1f3cb9dbe11dd0b26f6a06c024d10b9e34ff592b6bed68716195255a0ee",
+      "validation": {
+        "mae": 0.7536078691482544,
+        "mse": 0.8093255162239075,
+        "tactical_pairs": 141,
+        "tactical_correct": 81
+      },
+      "test": {
+        "mae": 0.702903151512146,
+        "mse": 0.7482146620750427,
+        "tactical_pairs": 129,
+        "tactical_correct": 61
+      }
+    },
+    "1701-human_residual": {
+      "seed": 1701,
+      "arm": "human_residual",
+      "wall_seconds": 0.776,
+      "parameters": 32491,
+      "checkpoint_sha256": "f83f5aa0dd776c7ba20c7bea766d7184cfcb0ca50e71df8ff04f240b17fd3baa",
+      "validation": {
+        "mae": 0.4835836887359619,
+        "mse": 0.4187849760055542,
+        "tactical_pairs": 141,
+        "tactical_correct": 94
+      },
+      "test": {
+        "mae": 0.5189321041107178,
+        "mse": 0.46678268909454346,
+        "tactical_pairs": 129,
+        "tactical_correct": 75
+      }
+    },
+    "2083-synthetic": {
+      "seed": 2083,
+      "arm": "synthetic",
+      "wall_seconds": 0.557,
+      "parameters": 32491,
+      "checkpoint_sha256": "0b5a85314e2d7edc2f3d3a663ac9ab5324872612619420343417b01f790452d0",
+      "validation": {
+        "mae": 0.7898512482643127,
+        "mse": 0.8475298881530762,
+        "tactical_pairs": 141,
+        "tactical_correct": 92
+      },
+      "test": {
+        "mae": 0.7523705959320068,
+        "mse": 0.8135340809822083,
+        "tactical_pairs": 129,
+        "tactical_correct": 56
+      }
+    },
+    "2083-human": {
+      "seed": 2083,
+      "arm": "human",
+      "wall_seconds": 0.483,
+      "parameters": 32491,
+      "checkpoint_sha256": "1f271724293b2fc224ab125e1953df533beb32af8d5a0a4b2abc7d52323d1db1",
+      "validation": {
+        "mae": 0.7516984939575195,
+        "mse": 0.8115273118019104,
+        "tactical_pairs": 141,
+        "tactical_correct": 82
+      },
+      "test": {
+        "mae": 0.7034666538238525,
+        "mse": 0.744642972946167,
+        "tactical_pairs": 129,
+        "tactical_correct": 65
+      }
+    },
+    "2083-human_residual": {
+      "seed": 2083,
+      "arm": "human_residual",
+      "wall_seconds": 0.526,
+      "parameters": 32491,
+      "checkpoint_sha256": "7a49a6cfd04ba04f1352cd36008e95fbacf0a3510f4c9d22526ae53f69c7edff",
+      "validation": {
+        "mae": 0.48908740282058716,
+        "mse": 0.4235200881958008,
+        "tactical_pairs": 141,
+        "tactical_correct": 95
+      },
+      "test": {
+        "mae": 0.522983729839325,
+        "mse": 0.4671132564544678,
+        "tactical_pairs": 129,
+        "tactical_correct": 75
+      }
+    }
+  },
+  "matches": [
+    {
+      "seed": 1701,
+      "candidate": "human",
+      "games": [
+        {
+          "opening": "middle-01",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 1854,
+          "fly_p50_us": 6981,
+          "fly_p95_us": 9083,
+          "pgn_file": "games/synthetic-middle-01-white.pgn"
+        },
+        {
+          "opening": "middle-01",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3306,
+          "fly_p50_us": 6788,
+          "fly_p95_us": 9572,
+          "pgn_file": "games/synthetic-middle-01-black.pgn"
+        },
+        {
+          "opening": "middle-02",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 24,
+          "fly_moves": 12,
+          "fly_min_us": 4873,
+          "fly_p50_us": 7175,
+          "fly_p95_us": 10898,
+          "pgn_file": "games/synthetic-middle-02-white.pgn"
+        },
+        {
+          "opening": "middle-02",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4474,
+          "fly_p50_us": 7232,
+          "fly_p95_us": 9885,
+          "pgn_file": "games/synthetic-middle-02-black.pgn"
+        },
+        {
+          "opening": "middle-03",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4212,
+          "fly_p50_us": 6659,
+          "fly_p95_us": 8892,
+          "pgn_file": "games/synthetic-middle-03-white.pgn"
+        },
+        {
+          "opening": "middle-03",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "loss",
+          "termination": "checkmate",
+          "played_plies": 39,
+          "fly_moves": 19,
+          "fly_min_us": 2017,
+          "fly_p50_us": 6293,
+          "fly_p95_us": 7376,
+          "pgn_file": "games/synthetic-middle-03-black.pgn"
+        },
+        {
+          "opening": "middle-04",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3337,
+          "fly_p50_us": 6426,
+          "fly_p95_us": 8345,
+          "pgn_file": "games/synthetic-middle-04-white.pgn"
+        },
+        {
+          "opening": "middle-04",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 1906,
+          "fly_p50_us": 7085,
+          "fly_p95_us": 9327,
+          "pgn_file": "games/synthetic-middle-04-black.pgn"
+        },
+        {
+          "opening": "middle-05",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 58,
+          "fly_moves": 29,
+          "fly_min_us": 1667,
+          "fly_p50_us": 7231,
+          "fly_p95_us": 9479,
+          "pgn_file": "games/synthetic-middle-05-white.pgn"
+        },
+        {
+          "opening": "middle-05",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 1894,
+          "fly_p50_us": 7332,
+          "fly_p95_us": 12819,
+          "pgn_file": "games/synthetic-middle-05-black.pgn"
+        },
+        {
+          "opening": "middle-06",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 1620,
+          "fly_p50_us": 6367,
+          "fly_p95_us": 9663,
+          "pgn_file": "games/synthetic-middle-06-white.pgn"
+        },
+        {
+          "opening": "middle-06",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3256,
+          "fly_p50_us": 5909,
+          "fly_p95_us": 9745,
+          "pgn_file": "games/synthetic-middle-06-black.pgn"
+        },
+        {
+          "opening": "end-01",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 27,
+          "fly_moves": 14,
+          "fly_min_us": 5219,
+          "fly_p50_us": 5798,
+          "fly_p95_us": 6409,
+          "pgn_file": "games/synthetic-end-01-white.pgn"
+        },
+        {
+          "opening": "end-01",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 152,
+          "fly_moves": 76,
+          "fly_min_us": 5516,
+          "fly_p50_us": 7455,
+          "fly_p95_us": 9551,
+          "pgn_file": "games/synthetic-end-01-black.pgn"
+        },
+        {
+          "opening": "end-02",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 2931,
+          "fly_p50_us": 6853,
+          "fly_p95_us": 10576,
+          "pgn_file": "games/synthetic-end-02-white.pgn"
+        },
+        {
+          "opening": "end-02",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4408,
+          "fly_p50_us": 7223,
+          "fly_p95_us": 10058,
+          "pgn_file": "games/synthetic-end-02-black.pgn"
+        },
+        {
+          "opening": "end-03",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4310,
+          "fly_p50_us": 7012,
+          "fly_p95_us": 9793,
+          "pgn_file": "games/synthetic-end-03-white.pgn"
+        },
+        {
+          "opening": "end-03",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 1925,
+          "fly_p50_us": 6501,
+          "fly_p95_us": 8417,
+          "pgn_file": "games/synthetic-end-03-black.pgn"
+        },
+        {
+          "opening": "end-04",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 22,
+          "fly_moves": 11,
+          "fly_min_us": 4776,
+          "fly_p50_us": 5255,
+          "fly_p95_us": 6195,
+          "pgn_file": "games/synthetic-end-04-white.pgn"
+        },
+        {
+          "opening": "end-04",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 2221,
+          "fly_p50_us": 6940,
+          "fly_p95_us": 10070,
+          "pgn_file": "games/synthetic-end-04-black.pgn"
+        },
+        {
+          "opening": "end-05",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 2913,
+          "fly_p50_us": 7608,
+          "fly_p95_us": 10700,
+          "pgn_file": "games/synthetic-end-05-white.pgn"
+        },
+        {
+          "opening": "end-05",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 1958,
+          "fly_p50_us": 7089,
+          "fly_p95_us": 9828,
+          "pgn_file": "games/synthetic-end-05-black.pgn"
+        },
+        {
+          "opening": "end-06",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 68,
+          "fly_moves": 34,
+          "fly_min_us": 1626,
+          "fly_p50_us": 5573,
+          "fly_p95_us": 6645,
+          "pgn_file": "games/synthetic-end-06-white.pgn"
+        },
+        {
+          "opening": "end-06",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3019,
+          "fly_p50_us": 7574,
+          "fly_p95_us": 10614,
+          "pgn_file": "games/synthetic-end-06-black.pgn"
+        }
+      ],
+      "wins": 0,
+      "draws": 6,
+      "losses": 1,
+      "unresolved": 17,
+      "score_fraction_lower": 0.125,
+      "score_fraction_upper": 0.8333333333333334,
+      "pair_point_bounds": [
+        [
+          "middle-01",
+          0,
+          2
+        ],
+        [
+          "middle-02",
+          0.5,
+          1.5
+        ],
+        [
+          "middle-03",
+          0,
+          1
+        ],
+        [
+          "middle-04",
+          0,
+          2
+        ],
+        [
+          "middle-05",
+          0.5,
+          1.5
+        ],
+        [
+          "middle-06",
+          0,
+          2
+        ],
+        [
+          "end-01",
+          1.0,
+          1.0
+        ],
+        [
+          "end-02",
+          0,
+          2
+        ],
+        [
+          "end-03",
+          0,
+          2
+        ],
+        [
+          "end-04",
+          0.5,
+          1.5
+        ],
+        [
+          "end-05",
+          0,
+          2
+        ],
+        [
+          "end-06",
+          0.5,
+          1.5
+        ]
+      ]
+    },
+    {
+      "seed": 1701,
+      "candidate": "human_residual",
+      "games": [
+        {
+          "opening": "middle-01",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "win",
+          "termination": "checkmate",
+          "played_plies": 18,
+          "fly_moves": 9,
+          "fly_min_us": 970,
+          "fly_p50_us": 6205,
+          "fly_p95_us": 10112,
+          "pgn_file": "games/synthetic-middle-01-white.pgn"
+        },
+        {
+          "opening": "middle-01",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "win",
+          "termination": "checkmate",
+          "played_plies": 33,
+          "fly_moves": 17,
+          "fly_min_us": 4155,
+          "fly_p50_us": 6151,
+          "fly_p95_us": 7779,
+          "pgn_file": "games/synthetic-middle-01-black.pgn"
+        },
+        {
+          "opening": "middle-02",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3680,
+          "fly_p50_us": 8065,
+          "fly_p95_us": 10819,
+          "pgn_file": "games/synthetic-middle-02-white.pgn"
+        },
+        {
+          "opening": "middle-02",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 1897,
+          "fly_p50_us": 7471,
+          "fly_p95_us": 9678,
+          "pgn_file": "games/synthetic-middle-02-black.pgn"
+        },
+        {
+          "opening": "middle-03",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "win",
+          "termination": "checkmate",
+          "played_plies": 39,
+          "fly_moves": 20,
+          "fly_min_us": 1986,
+          "fly_p50_us": 6762,
+          "fly_p95_us": 7791,
+          "pgn_file": "games/synthetic-middle-03-white.pgn"
+        },
+        {
+          "opening": "middle-03",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "win",
+          "termination": "checkmate",
+          "played_plies": 76,
+          "fly_moves": 38,
+          "fly_min_us": 2119,
+          "fly_p50_us": 5835,
+          "fly_p95_us": 7157,
+          "pgn_file": "games/synthetic-middle-03-black.pgn"
+        },
+        {
+          "opening": "middle-04",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "win",
+          "termination": "checkmate",
+          "played_plies": 42,
+          "fly_moves": 21,
+          "fly_min_us": 2330,
+          "fly_p50_us": 7703,
+          "fly_p95_us": 10298,
+          "pgn_file": "games/synthetic-middle-04-white.pgn"
+        },
+        {
+          "opening": "middle-04",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "win",
+          "termination": "checkmate",
+          "played_plies": 49,
+          "fly_moves": 25,
+          "fly_min_us": 2072,
+          "fly_p50_us": 7533,
+          "fly_p95_us": 9323,
+          "pgn_file": "games/synthetic-middle-04-black.pgn"
+        },
+        {
+          "opening": "middle-05",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 28,
+          "fly_moves": 14,
+          "fly_min_us": 6207,
+          "fly_p50_us": 7565,
+          "fly_p95_us": 9421,
+          "pgn_file": "games/synthetic-middle-05-white.pgn"
+        },
+        {
+          "opening": "middle-05",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "win",
+          "termination": "checkmate",
+          "played_plies": 66,
+          "fly_moves": 33,
+          "fly_min_us": 1934,
+          "fly_p50_us": 5774,
+          "fly_p95_us": 8170,
+          "pgn_file": "games/synthetic-middle-05-black.pgn"
+        },
+        {
+          "opening": "middle-06",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3351,
+          "fly_p50_us": 6022,
+          "fly_p95_us": 11379,
+          "pgn_file": "games/synthetic-middle-06-white.pgn"
+        },
+        {
+          "opening": "middle-06",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "win",
+          "termination": "checkmate",
+          "played_plies": 58,
+          "fly_moves": 29,
+          "fly_min_us": 3942,
+          "fly_p50_us": 5445,
+          "fly_p95_us": 14330,
+          "pgn_file": "games/synthetic-middle-06-black.pgn"
+        },
+        {
+          "opening": "end-01",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3112,
+          "fly_p50_us": 5893,
+          "fly_p95_us": 9151,
+          "pgn_file": "games/synthetic-end-01-white.pgn"
+        },
+        {
+          "opening": "end-01",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4758,
+          "fly_p50_us": 8196,
+          "fly_p95_us": 12726,
+          "pgn_file": "games/synthetic-end-01-black.pgn"
+        },
+        {
+          "opening": "end-02",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 2612,
+          "fly_p50_us": 6973,
+          "fly_p95_us": 9657,
+          "pgn_file": "games/synthetic-end-02-white.pgn"
+        },
+        {
+          "opening": "end-02",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4991,
+          "fly_p50_us": 6923,
+          "fly_p95_us": 21682,
+          "pgn_file": "games/synthetic-end-02-black.pgn"
+        },
+        {
+          "opening": "end-03",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 138,
+          "fly_moves": 69,
+          "fly_min_us": 3369,
+          "fly_p50_us": 6313,
+          "fly_p95_us": 7860,
+          "pgn_file": "games/synthetic-end-03-white.pgn"
+        },
+        {
+          "opening": "end-03",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "win",
+          "termination": "checkmate",
+          "played_plies": 23,
+          "fly_moves": 12,
+          "fly_min_us": 1641,
+          "fly_p50_us": 5600,
+          "fly_p95_us": 6969,
+          "pgn_file": "games/synthetic-end-03-black.pgn"
+        },
+        {
+          "opening": "end-04",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3783,
+          "fly_p50_us": 7109,
+          "fly_p95_us": 10286,
+          "pgn_file": "games/synthetic-end-04-white.pgn"
+        },
+        {
+          "opening": "end-04",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4047,
+          "fly_p50_us": 7078,
+          "fly_p95_us": 14715,
+          "pgn_file": "games/synthetic-end-04-black.pgn"
+        },
+        {
+          "opening": "end-05",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 2897,
+          "fly_p50_us": 7727,
+          "fly_p95_us": 10343,
+          "pgn_file": "games/synthetic-end-05-white.pgn"
+        },
+        {
+          "opening": "end-05",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "win",
+          "termination": "checkmate",
+          "played_plies": 133,
+          "fly_moves": 67,
+          "fly_min_us": 2111,
+          "fly_p50_us": 5025,
+          "fly_p95_us": 7630,
+          "pgn_file": "games/synthetic-end-05-black.pgn"
+        },
+        {
+          "opening": "end-06",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 151,
+          "fly_moves": 76,
+          "fly_min_us": 4032,
+          "fly_p50_us": 7425,
+          "fly_p95_us": 10126,
+          "pgn_file": "games/synthetic-end-06-white.pgn"
+        },
+        {
+          "opening": "end-06",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 1701,
+          "status": "win",
+          "termination": "checkmate",
+          "played_plies": 14,
+          "fly_moves": 7,
+          "fly_min_us": 3194,
+          "fly_p50_us": 4552,
+          "fly_p95_us": 4704,
+          "pgn_file": "games/synthetic-end-06-black.pgn"
+        }
+      ],
+      "wins": 11,
+      "draws": 3,
+      "losses": 0,
+      "unresolved": 10,
+      "score_fraction_lower": 0.5208333333333334,
+      "score_fraction_upper": 0.9375,
+      "pair_point_bounds": [
+        [
+          "middle-01",
+          2,
+          2
+        ],
+        [
+          "middle-02",
+          0,
+          2
+        ],
+        [
+          "middle-03",
+          2,
+          2
+        ],
+        [
+          "middle-04",
+          2,
+          2
+        ],
+        [
+          "middle-05",
+          1.5,
+          1.5
+        ],
+        [
+          "middle-06",
+          1,
+          2
+        ],
+        [
+          "end-01",
+          0,
+          2
+        ],
+        [
+          "end-02",
+          0,
+          2
+        ],
+        [
+          "end-03",
+          1.5,
+          1.5
+        ],
+        [
+          "end-04",
+          0,
+          2
+        ],
+        [
+          "end-05",
+          1,
+          2
+        ],
+        [
+          "end-06",
+          1.5,
+          1.5
+        ]
+      ]
+    },
+    {
+      "seed": 2083,
+      "candidate": "human",
+      "games": [
+        {
+          "opening": "middle-01",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 108,
+          "fly_moves": 54,
+          "fly_min_us": 2582,
+          "fly_p50_us": 6442,
+          "fly_p95_us": 9274,
+          "pgn_file": "games/synthetic-middle-01-white.pgn"
+        },
+        {
+          "opening": "middle-01",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4368,
+          "fly_p50_us": 8417,
+          "fly_p95_us": 10766,
+          "pgn_file": "games/synthetic-middle-01-black.pgn"
+        },
+        {
+          "opening": "middle-02",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 2173,
+          "fly_p50_us": 7445,
+          "fly_p95_us": 9968,
+          "pgn_file": "games/synthetic-middle-02-white.pgn"
+        },
+        {
+          "opening": "middle-02",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 2211,
+          "fly_p50_us": 8192,
+          "fly_p95_us": 11534,
+          "pgn_file": "games/synthetic-middle-02-black.pgn"
+        },
+        {
+          "opening": "middle-03",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 61,
+          "fly_moves": 31,
+          "fly_min_us": 5579,
+          "fly_p50_us": 7808,
+          "fly_p95_us": 12217,
+          "pgn_file": "games/synthetic-middle-03-white.pgn"
+        },
+        {
+          "opening": "middle-03",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 2850,
+          "fly_p50_us": 7004,
+          "fly_p95_us": 9827,
+          "pgn_file": "games/synthetic-middle-03-black.pgn"
+        },
+        {
+          "opening": "middle-04",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3711,
+          "fly_p50_us": 7957,
+          "fly_p95_us": 11782,
+          "pgn_file": "games/synthetic-middle-04-white.pgn"
+        },
+        {
+          "opening": "middle-04",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 1932,
+          "fly_p50_us": 8641,
+          "fly_p95_us": 19333,
+          "pgn_file": "games/synthetic-middle-04-black.pgn"
+        },
+        {
+          "opening": "middle-05",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 86,
+          "fly_moves": 43,
+          "fly_min_us": 3835,
+          "fly_p50_us": 7193,
+          "fly_p95_us": 11762,
+          "pgn_file": "games/synthetic-middle-05-white.pgn"
+        },
+        {
+          "opening": "middle-05",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 2068,
+          "fly_p50_us": 8123,
+          "fly_p95_us": 11297,
+          "pgn_file": "games/synthetic-middle-05-black.pgn"
+        },
+        {
+          "opening": "middle-06",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 1748,
+          "fly_p50_us": 6914,
+          "fly_p95_us": 9972,
+          "pgn_file": "games/synthetic-middle-06-white.pgn"
+        },
+        {
+          "opening": "middle-06",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4275,
+          "fly_p50_us": 7643,
+          "fly_p95_us": 9642,
+          "pgn_file": "games/synthetic-middle-06-black.pgn"
+        },
+        {
+          "opening": "end-01",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 2538,
+          "fly_p50_us": 6433,
+          "fly_p95_us": 13103,
+          "pgn_file": "games/synthetic-end-01-white.pgn"
+        },
+        {
+          "opening": "end-01",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3775,
+          "fly_p50_us": 8733,
+          "fly_p95_us": 12991,
+          "pgn_file": "games/synthetic-end-01-black.pgn"
+        },
+        {
+          "opening": "end-02",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4379,
+          "fly_p50_us": 6614,
+          "fly_p95_us": 8796,
+          "pgn_file": "games/synthetic-end-02-white.pgn"
+        },
+        {
+          "opening": "end-02",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4622,
+          "fly_p50_us": 7388,
+          "fly_p95_us": 10486,
+          "pgn_file": "games/synthetic-end-02-black.pgn"
+        },
+        {
+          "opening": "end-03",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3808,
+          "fly_p50_us": 7355,
+          "fly_p95_us": 11105,
+          "pgn_file": "games/synthetic-end-03-white.pgn"
+        },
+        {
+          "opening": "end-03",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 1421,
+          "fly_p50_us": 6033,
+          "fly_p95_us": 10334,
+          "pgn_file": "games/synthetic-end-03-black.pgn"
+        },
+        {
+          "opening": "end-04",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 19,
+          "fly_moves": 10,
+          "fly_min_us": 4022,
+          "fly_p50_us": 4892,
+          "fly_p95_us": 10939,
+          "pgn_file": "games/synthetic-end-04-white.pgn"
+        },
+        {
+          "opening": "end-04",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3773,
+          "fly_p50_us": 5898,
+          "fly_p95_us": 8875,
+          "pgn_file": "games/synthetic-end-04-black.pgn"
+        },
+        {
+          "opening": "end-05",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 32,
+          "fly_moves": 16,
+          "fly_min_us": 4243,
+          "fly_p50_us": 5544,
+          "fly_p95_us": 5917,
+          "pgn_file": "games/synthetic-end-05-white.pgn"
+        },
+        {
+          "opening": "end-05",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 22,
+          "fly_moves": 11,
+          "fly_min_us": 5160,
+          "fly_p50_us": 5845,
+          "fly_p95_us": 9848,
+          "pgn_file": "games/synthetic-end-05-black.pgn"
+        },
+        {
+          "opening": "end-06",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 33,
+          "fly_moves": 17,
+          "fly_min_us": 2029,
+          "fly_p50_us": 4913,
+          "fly_p95_us": 6892,
+          "pgn_file": "games/synthetic-end-06-white.pgn"
+        },
+        {
+          "opening": "end-06",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 2578,
+          "fly_p50_us": 6465,
+          "fly_p95_us": 12114,
+          "pgn_file": "games/synthetic-end-06-black.pgn"
+        }
+      ],
+      "wins": 0,
+      "draws": 7,
+      "losses": 0,
+      "unresolved": 17,
+      "score_fraction_lower": 0.14583333333333334,
+      "score_fraction_upper": 0.8541666666666666,
+      "pair_point_bounds": [
+        [
+          "middle-01",
+          0.5,
+          1.5
+        ],
+        [
+          "middle-02",
+          0,
+          2
+        ],
+        [
+          "middle-03",
+          0.5,
+          1.5
+        ],
+        [
+          "middle-04",
+          0,
+          2
+        ],
+        [
+          "middle-05",
+          0.5,
+          1.5
+        ],
+        [
+          "middle-06",
+          0,
+          2
+        ],
+        [
+          "end-01",
+          0,
+          2
+        ],
+        [
+          "end-02",
+          0,
+          2
+        ],
+        [
+          "end-03",
+          0,
+          2
+        ],
+        [
+          "end-04",
+          0.5,
+          1.5
+        ],
+        [
+          "end-05",
+          1.0,
+          1.0
+        ],
+        [
+          "end-06",
+          0.5,
+          1.5
+        ]
+      ]
+    },
+    {
+      "seed": 2083,
+      "candidate": "human_residual",
+      "games": [
+        {
+          "opening": "middle-01",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4365,
+          "fly_p50_us": 7302,
+          "fly_p95_us": 14417,
+          "pgn_file": "games/synthetic-middle-01-white.pgn"
+        },
+        {
+          "opening": "middle-01",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3005,
+          "fly_p50_us": 6449,
+          "fly_p95_us": 15525,
+          "pgn_file": "games/synthetic-middle-01-black.pgn"
+        },
+        {
+          "opening": "middle-02",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "win",
+          "termination": "checkmate",
+          "played_plies": 110,
+          "fly_moves": 55,
+          "fly_min_us": 1642,
+          "fly_p50_us": 6298,
+          "fly_p95_us": 9148,
+          "pgn_file": "games/synthetic-middle-02-white.pgn"
+        },
+        {
+          "opening": "middle-02",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "win",
+          "termination": "checkmate",
+          "played_plies": 39,
+          "fly_moves": 20,
+          "fly_min_us": 2290,
+          "fly_p50_us": 5126,
+          "fly_p95_us": 7672,
+          "pgn_file": "games/synthetic-middle-02-black.pgn"
+        },
+        {
+          "opening": "middle-03",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "win",
+          "termination": "checkmate",
+          "played_plies": 71,
+          "fly_moves": 36,
+          "fly_min_us": 1665,
+          "fly_p50_us": 6738,
+          "fly_p95_us": 8363,
+          "pgn_file": "games/synthetic-middle-03-white.pgn"
+        },
+        {
+          "opening": "middle-03",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "win",
+          "termination": "checkmate",
+          "played_plies": 140,
+          "fly_moves": 70,
+          "fly_min_us": 2244,
+          "fly_p50_us": 6181,
+          "fly_p95_us": 8487,
+          "pgn_file": "games/synthetic-middle-03-black.pgn"
+        },
+        {
+          "opening": "middle-04",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3421,
+          "fly_p50_us": 6565,
+          "fly_p95_us": 9143,
+          "pgn_file": "games/synthetic-middle-04-white.pgn"
+        },
+        {
+          "opening": "middle-04",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3113,
+          "fly_p50_us": 7107,
+          "fly_p95_us": 9549,
+          "pgn_file": "games/synthetic-middle-04-black.pgn"
+        },
+        {
+          "opening": "middle-05",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "win",
+          "termination": "checkmate",
+          "played_plies": 47,
+          "fly_moves": 24,
+          "fly_min_us": 1186,
+          "fly_p50_us": 6962,
+          "fly_p95_us": 8669,
+          "pgn_file": "games/synthetic-middle-05-white.pgn"
+        },
+        {
+          "opening": "middle-05",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4326,
+          "fly_p50_us": 7068,
+          "fly_p95_us": 9787,
+          "pgn_file": "games/synthetic-middle-05-black.pgn"
+        },
+        {
+          "opening": "middle-06",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4571,
+          "fly_p50_us": 6464,
+          "fly_p95_us": 9575,
+          "pgn_file": "games/synthetic-middle-06-white.pgn"
+        },
+        {
+          "opening": "middle-06",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "win",
+          "termination": "checkmate",
+          "played_plies": 64,
+          "fly_moves": 32,
+          "fly_min_us": 3686,
+          "fly_p50_us": 5827,
+          "fly_p95_us": 7354,
+          "pgn_file": "games/synthetic-middle-06-black.pgn"
+        },
+        {
+          "opening": "end-01",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "win",
+          "termination": "checkmate",
+          "played_plies": 83,
+          "fly_moves": 42,
+          "fly_min_us": 3257,
+          "fly_p50_us": 5796,
+          "fly_p95_us": 7449,
+          "pgn_file": "games/synthetic-end-01-white.pgn"
+        },
+        {
+          "opening": "end-01",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4889,
+          "fly_p50_us": 6985,
+          "fly_p95_us": 13473,
+          "pgn_file": "games/synthetic-end-01-black.pgn"
+        },
+        {
+          "opening": "end-02",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4899,
+          "fly_p50_us": 7301,
+          "fly_p95_us": 9895,
+          "pgn_file": "games/synthetic-end-02-white.pgn"
+        },
+        {
+          "opening": "end-02",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4612,
+          "fly_p50_us": 7233,
+          "fly_p95_us": 11022,
+          "pgn_file": "games/synthetic-end-02-black.pgn"
+        },
+        {
+          "opening": "end-03",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3640,
+          "fly_p50_us": 6355,
+          "fly_p95_us": 9187,
+          "pgn_file": "games/synthetic-end-03-white.pgn"
+        },
+        {
+          "opening": "end-03",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "win",
+          "termination": "checkmate",
+          "played_plies": 135,
+          "fly_moves": 68,
+          "fly_min_us": 1586,
+          "fly_p50_us": 5340,
+          "fly_p95_us": 8468,
+          "pgn_file": "games/synthetic-end-03-black.pgn"
+        },
+        {
+          "opening": "end-04",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 147,
+          "fly_moves": 74,
+          "fly_min_us": 4304,
+          "fly_p50_us": 6163,
+          "fly_p95_us": 9117,
+          "pgn_file": "games/synthetic-end-04-white.pgn"
+        },
+        {
+          "opening": "end-04",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 3233,
+          "fly_p50_us": 5886,
+          "fly_p95_us": 9795,
+          "pgn_file": "games/synthetic-end-04-black.pgn"
+        },
+        {
+          "opening": "end-05",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 5305,
+          "fly_p50_us": 7243,
+          "fly_p95_us": 10932,
+          "pgn_file": "games/synthetic-end-05-white.pgn"
+        },
+        {
+          "opening": "end-05",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "unresolved",
+          "termination": "ply_cap",
+          "played_plies": 160,
+          "fly_moves": 80,
+          "fly_min_us": 4595,
+          "fly_p50_us": 7729,
+          "fly_p95_us": 12842,
+          "pgn_file": "games/synthetic-end-05-black.pgn"
+        },
+        {
+          "opening": "end-06",
+          "fly_color": "white",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 144,
+          "fly_moves": 72,
+          "fly_min_us": 1586,
+          "fly_p50_us": 6170,
+          "fly_p95_us": 9439,
+          "pgn_file": "games/synthetic-end-06-white.pgn"
+        },
+        {
+          "opening": "end-06",
+          "fly_color": "black",
+          "opponent": "synthetic",
+          "seed": 2083,
+          "status": "draw",
+          "termination": "fivefold_repetition",
+          "played_plies": 25,
+          "fly_moves": 12,
+          "fly_min_us": 3266,
+          "fly_p50_us": 4383,
+          "fly_p95_us": 4806,
+          "pgn_file": "games/synthetic-end-06-black.pgn"
+        }
+      ],
+      "wins": 8,
+      "draws": 3,
+      "losses": 0,
+      "unresolved": 13,
+      "score_fraction_lower": 0.3958333333333333,
+      "score_fraction_upper": 0.9375,
+      "pair_point_bounds": [
+        [
+          "middle-01",
+          0,
+          2
+        ],
+        [
+          "middle-02",
+          2,
+          2
+        ],
+        [
+          "middle-03",
+          2,
+          2
+        ],
+        [
+          "middle-04",
+          0,
+          2
+        ],
+        [
+          "middle-05",
+          1,
+          2
+        ],
+        [
+          "middle-06",
+          1,
+          2
+        ],
+        [
+          "end-01",
+          1,
+          2
+        ],
+        [
+          "end-02",
+          0,
+          2
+        ],
+        [
+          "end-03",
+          1,
+          2
+        ],
+        [
+          "end-04",
+          0.5,
+          1.5
+        ],
+        [
+          "end-05",
+          0,
+          2
+        ],
+        [
+          "end-06",
+          1.0,
+          1.0
+        ]
+      ]
+    }
+  ]
+}

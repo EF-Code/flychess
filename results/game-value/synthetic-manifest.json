@@ -1,0 +1,28 @@
+{
+  "protocol": "flynet-stockfish18-search-labels-v1",
+  "engine": {
+    "name": "Stockfish 18",
+    "author": "the Stockfish developers (see AUTHORS file)"
+  },
+  "engine_sha256": "6b087694916228c905a5e14db74cca8c7e5643602226af1fa5d42353c455b9f9",
+  "chess": "1.11.2",
+  "seed": 28187,
+  "games_requested": 480,
+  "positions_per_game": 8,
+  "nodes_requested": 4096,
+  "multipv": 3,
+  "provenance": "seeded synthetic games; no match PGNs or human games",
+  "score_perspective": "side to move at root",
+  "threads": 1,
+  "hash_mb": 16,
+  "show_wdl": true,
+  "positions": 3840,
+  "games": 480,
+  "candidates": 11480,
+  "positions_by_split": {
+    "test": 336,
+    "train": 3144,
+    "validation": 360
+  },
+  "positions_sha256": "4fad3ca7e4af1453c8785d433d1f2edce2d81189c3a3292b4132a4100462517f"
+}

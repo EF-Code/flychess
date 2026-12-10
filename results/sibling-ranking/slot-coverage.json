@@ -1,0 +1,30 @@
+{
+  "1701-ranked": {
+    "slot_changes": 369,
+    "both": 50,
+    "better_present": 94,
+    "better_added": 8,
+    "better_removed": 9
+  },
+  "1701-calibrated": {
+    "slot_changes": 371,
+    "both": 48,
+    "better_present": 89,
+    "better_added": 4,
+    "better_removed": 10
+  },
+  "2083-ranked": {
+    "slot_changes": 366,
+    "both": 49,
+    "better_present": 95,
+    "better_added": 9,
+    "better_removed": 9
+  },
+  "2083-calibrated": {
+    "slot_changes": 367,
+    "both": 51,
+    "better_present": 98,
+    "better_added": 13,
+    "better_removed": 10
+  }
+}

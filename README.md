@@ -38,6 +38,23 @@ reconstruction. MaleCNS/FlyWire calibration remains a separate provenance-
 locked research track. The legacy artifact adapter is retained only as a
 clearly isolated comparison path in [the comparison runtime note](docs/chessfly-runtime.md).
 
+## Paired-opening baseline
+
+The published checkpoint played 48 games across 12 openings with colors
+swapped. Against a one-ply material heuristic it lost 18 games; six reached
+the ply cap unresolved. The [match report](docs/paired-opening-arena.md)
+includes the controls, full game records, and reproduction instructions.
+
+The [Stockfish 18 ladder](docs/stockfish18-ladder.md) also evaluates a frozen
+value reranker. The [matched Colab run](docs/matched-value-controls.md) compared
+FlyNet with rewired and dense value controls; both controls lowered held-out
+value error, but the games did not establish a strength ranking. The [game-derived
+value study](docs/game-derived-values.md) tests whether a learned residual
+adds anything beyond material on held positions. The [sibling-ranking study](docs/sibling-ranking.md)
+compares equal-inventory move rankings and timed games. The [full-legal-list proposer](docs/full-legal-move-proposal.md)
+improves shortlist recall and timed play without changing the leaf evaluator. See the [strength roadmap](docs/strength-roadmap.md) for the
+evidence, training controls, and match protocol required to claim parity.
+
 ## Run the source checks
 
 From a Python virtual environment, install the development dependencies and run the test suite:

@@ -1,0 +1,135 @@
+{
+  "april": {
+    "month": "2013-04",
+    "archive_sha256": "11c795d3c81c49fa97cd958b0984c044410c78ad90f454ed08abb57ab7d00d52",
+    "engine_sha256": "6b087694916228c905a5e14db74cca8c7e5643602226af1fa5d42353c455b9f9",
+    "dataset_sha256": "e0f50b777af1fae6b69131f7acf510b6416eb98c52408c660f5bbf9580981499",
+    "sampled_roots": 1414,
+    "positions": 1317,
+    "sampled_games": 360,
+    "positions_per_game": 4,
+    "nodes": 32768,
+    "multipv": 3,
+    "unrestricted": true
+  },
+  "held_roots": 1317,
+  "held_games": 360,
+  "quiet_teacher_moves": 905,
+  "legacy": {
+    "recall_at_4": 0.35155656795747914,
+    "recall_interval": [
+      0.32577432488146774,
+      0.3786268718348713
+    ],
+    "quiet_recall": 0.10386740331491713,
+    "forcing_recall": 0.8956310679611651,
+    "top1": 0.1791951404707669,
+    "top3_set_recall": 0.27031131359149585
+  },
+  "handcrafted": {
+    "recall_at_4": 0.42444950645406226,
+    "recall_interval": [
+      0.3978737534029668,
+      0.45134351071808554
+    ],
+    "quiet_recall": 0.25524861878453037,
+    "forcing_recall": 0.7961165048543689,
+    "top1": 0.23158694001518604,
+    "top3_set_recall": 0.3464945583396608
+  },
+  "models": [
+    {
+      "recall_at_4": 0.5034168564920274,
+      "recall_interval": [
+        0.47535918584924614,
+        0.5315146152496224
+      ],
+      "quiet_recall": 0.3237569060773481,
+      "forcing_recall": 0.8980582524271845,
+      "top1": 0.2498101746393318,
+      "top3_set_recall": 0.41255378385218927,
+      "delta_vs_legacy": 0.15186028853454822,
+      "interval_vs_legacy": [
+        0.12194608374108243,
+        0.18093237248655497
+      ],
+      "delta_vs_handcrafted": 0.07896735003796507,
+      "interval_vs_handcrafted": [
+        0.05355674221844737,
+        0.10368144252441773
+      ],
+      "architecture": "linear",
+      "seed": 1701
+    },
+    {
+      "recall_at_4": 0.5041761579347,
+      "recall_interval": [
+        0.4767707539984768,
+        0.531930879038317
+      ],
+      "quiet_recall": 0.32265193370165746,
+      "forcing_recall": 0.9029126213592233,
+      "top1": 0.24905087319665908,
+      "top3_set_recall": 0.4112882814477348,
+      "delta_vs_legacy": 0.15261958997722094,
+      "interval_vs_legacy": [
+        0.12356221329769793,
+        0.18105423987776928
+      ],
+      "delta_vs_handcrafted": 0.07972665148063782,
+      "interval_vs_handcrafted": [
+        0.054626495051840564,
+        0.10432354221012734
+      ],
+      "architecture": "linear",
+      "seed": 2083
+    },
+    {
+      "recall_at_4": 0.592255125284738,
+      "recall_interval": [
+        0.5651164227617921,
+        0.6195593636759076
+      ],
+      "quiet_recall": 0.4331491712707182,
+      "forcing_recall": 0.941747572815534,
+      "top1": 0.2839787395596052,
+      "top3_set_recall": 0.48089091369273607,
+      "delta_vs_legacy": 0.24069855732725892,
+      "interval_vs_legacy": [
+        0.21104211921892502,
+        0.2696969696969697
+      ],
+      "delta_vs_handcrafted": 0.16780561883067577,
+      "interval_vs_handcrafted": [
+        0.13978226425370732,
+        0.19512241420819676
+      ],
+      "architecture": "mlp",
+      "seed": 1701
+    },
+    {
+      "recall_at_4": 0.5869400151860289,
+      "recall_interval": [
+        0.5600596786534047,
+        0.6141801488021316
+      ],
+      "quiet_recall": 0.4220994475138122,
+      "forcing_recall": 0.9490291262135923,
+      "top1": 0.2824601366742597,
+      "top3_set_recall": 0.4753227031131359,
+      "delta_vs_legacy": 0.23538344722854973,
+      "interval_vs_legacy": [
+        0.20623930872270274,
+        0.2637224303796298
+      ],
+      "delta_vs_handcrafted": 0.1624905087319666,
+      "interval_vs_handcrafted": [
+        0.1347880878168237,
+        0.18947428502763758
+      ],
+      "architecture": "mlp",
+      "seed": 2083
+    }
+  ],
+  "bootstrap_unit": "archive game"
+}

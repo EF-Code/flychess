@@ -1,0 +1,688 @@
+{
+  "protocol": "flynet-equal-material-teacher-stability-v1",
+  "seed": 442273,
+  "nodes_requested": 32768,
+  "multipv": 2,
+  "fixed_candidates": true,
+  "near_tie_threshold": 0.02,
+  "pairs": 96,
+  "outcomes": {
+    "same": 82,
+    "reverse": 6,
+    "near_tie": 8
+  },
+  "records": [
+    {
+      "game": 362,
+      "ply": 94,
+      "shallow_gap": 0.8180000000000001,
+      "deep_gap": 0.929,
+      "outcome": "same"
+    },
+    {
+      "game": 334,
+      "ply": 40,
+      "shallow_gap": 0.97,
+      "deep_gap": 0.991,
+      "outcome": "same"
+    },
+    {
+      "game": 946,
+      "ply": 22,
+      "shallow_gap": 0.8759999999999999,
+      "deep_gap": 0.325,
+      "outcome": "same"
+    },
+    {
+      "game": 1405,
+      "ply": 43,
+      "shallow_gap": 0.986,
+      "deep_gap": 0.381,
+      "outcome": "same"
+    },
+    {
+      "game": 304,
+      "ply": 31,
+      "shallow_gap": 0.73,
+      "deep_gap": 0.15100000000000002,
+      "outcome": "same"
+    },
+    {
+      "game": 1295,
+      "ply": 57,
+      "shallow_gap": 1.003,
+      "deep_gap": 0.998,
+      "outcome": "same"
+    },
+    {
+      "game": 313,
+      "ply": 39,
+      "shallow_gap": 0.881,
+      "deep_gap": 0.28700000000000003,
+      "outcome": "same"
+    },
+    {
+      "game": 828,
+      "ply": 29,
+      "shallow_gap": 0.268,
+      "deep_gap": 0.030000000000000027,
+      "outcome": "same"
+    },
+    {
+      "game": 58,
+      "ply": 60,
+      "shallow_gap": 0.5389999999999999,
+      "deep_gap": 0.947,
+      "outcome": "same"
+    },
+    {
+      "game": 1,
+      "ply": 28,
+      "shallow_gap": 0.375,
+      "deep_gap": -0.119,
+      "outcome": "reverse"
+    },
+    {
+      "game": 352,
+      "ply": 22,
+      "shallow_gap": 0.5109999999999999,
+      "deep_gap": 0.873,
+      "outcome": "same"
+    },
+    {
+      "game": 1471,
+      "ply": 57,
+      "shallow_gap": 0.73,
+      "deep_gap": 0.055,
+      "outcome": "same"
+    },
+    {
+      "game": 924,
+      "ply": 83,
+      "shallow_gap": 0.911,
+      "deep_gap": 0.7649999999999999,
+      "outcome": "same"
+    },
+    {
+      "game": 310,
+      "ply": 48,
+      "shallow_gap": 0.849,
+      "deep_gap": 0.385,
+      "outcome": "same"
+    },
+    {
+      "game": 1044,
+      "ply": 56,
+      "shallow_gap": 0.717,
+      "deep_gap": 0.454,
+      "outcome": "same"
+    },
+    {
+      "game": 967,
+      "ply": 42,
+      "shallow_gap": 0.998,
+      "deep_gap": 1.05,
+      "outcome": "same"
+    },
+    {
+      "game": 605,
+      "ply": 33,
+      "shallow_gap": 0.931,
+      "deep_gap": 0.964,
+      "outcome": "same"
+    },
+    {
+      "game": 1381,
+      "ply": 51,
+      "shallow_gap": 0.245,
+      "deep_gap": 1.015,
+      "outcome": "same"
+    },
+    {
+      "game": 577,
+      "ply": 35,
+      "shallow_gap": 0.245,
+      "deep_gap": 0.617,
+      "outcome": "same"
+    },
+    {
+      "game": 332,
+      "ply": 60,
+      "shallow_gap": 0.829,
+      "deep_gap": 0.0020000000000000018,
+      "outcome": "near_tie"
+    },
+    {
+      "game": 1019,
+      "ply": 59,
+      "shallow_gap": 2.0,
+      "deep_gap": 2.0,
+      "outcome": "same"
+    },
+    {
+      "game": 609,
+      "ply": 21,
+      "shallow_gap": 0.214,
+      "deep_gap": 0.22599999999999998,
+      "outcome": "same"
+    },
+    {
+      "game": 943,
+      "ply": 33,
+      "shallow_gap": 0.43999999999999995,
+      "deep_gap": 0.09299999999999997,
+      "outcome": "same"
+    },
+    {
+      "game": 1260,
+      "ply": 43,
+      "shallow_gap": 0.351,
+      "deep_gap": 0.431,
+      "outcome": "same"
+    },
+    {
+      "game": 233,
+      "ply": 38,
+      "shallow_gap": 0.296,
+      "deep_gap": 0.157,
+      "outcome": "same"
+    },
+    {
+      "game": 862,
+      "ply": 38,
+      "shallow_gap": 0.46799999999999997,
+      "deep_gap": 0.697,
+      "outcome": "same"
+    },
+    {
+      "game": 1402,
+      "ply": 18,
+      "shallow_gap": 0.25200000000000006,
+      "deep_gap": 0.07000000000000006,
+      "outcome": "same"
+    },
+    {
+      "game": 911,
+      "ply": 51,
+      "shallow_gap": 1.7469999999999999,
+      "deep_gap": 1.92,
+      "outcome": "same"
+    },
+    {
+      "game": 391,
+      "ply": 30,
+      "shallow_gap": 0.24,
+      "deep_gap": -0.15499999999999992,
+      "outcome": "reverse"
+    },
+    {
+      "game": 1493,
+      "ply": 33,
+      "shallow_gap": 0.813,
+      "deep_gap": 0.638,
+      "outcome": "same"
+    },
+    {
+      "game": 847,
+      "ply": 44,
+      "shallow_gap": 0.33499999999999996,
+      "deep_gap": 0.8160000000000001,
+      "outcome": "same"
+    },
+    {
+      "game": 891,
+      "ply": 55,
+      "shallow_gap": 0.7969999999999999,
+      "deep_gap": 0.09899999999999998,
+      "outcome": "same"
+    },
+    {
+      "game": 790,
+      "ply": 37,
+      "shallow_gap": 0.572,
+      "deep_gap": 0.719,
+      "outcome": "same"
+    },
+    {
+      "game": 351,
+      "ply": 46,
+      "shallow_gap": 2.0,
+      "deep_gap": 2.0,
+      "outcome": "same"
+    },
+    {
+      "game": 1485,
+      "ply": 101,
+      "shallow_gap": 0.998,
+      "deep_gap": 0.994,
+      "outcome": "same"
+    },
+    {
+      "game": 456,
+      "ply": 21,
+      "shallow_gap": 0.974,
+      "deep_gap": 1.669,
+      "outcome": "same"
+    },
+    {
+      "game": 901,
+      "ply": 24,
+      "shallow_gap": 0.563,
+      "deep_gap": 0.161,
+      "outcome": "same"
+    },
+    {
+      "game": 326,
+      "ply": 63,
+      "shallow_gap": 0.49699999999999994,
+      "deep_gap": 0.642,
+      "outcome": "same"
+    },
+    {
+      "game": 968,
+      "ply": 72,
+      "shallow_gap": 0.46199999999999997,
+      "deep_gap": 0.031000000000000028,
+      "outcome": "same"
+    },
+    {
+      "game": 1239,
+      "ply": 28,
+      "shallow_gap": 0.264,
+      "deep_gap": 0.78,
+      "outcome": "same"
+    },
+    {
+      "game": 407,
+      "ply": 21,
+      "shallow_gap": 0.627,
+      "deep_gap": 0.604,
+      "outcome": "same"
+    },
+    {
+      "game": 402,
+      "ply": 26,
+      "shallow_gap": 0.599,
+      "deep_gap": 0.030000000000000027,
+      "outcome": "same"
+    },
+    {
+      "game": 464,
+      "ply": 44,
+      "shallow_gap": 0.40199999999999997,
+      "deep_gap": 0.48100000000000004,
+      "outcome": "same"
+    },
+    {
+      "game": 1051,
+      "ply": 64,
+      "shallow_gap": 0.30700000000000005,
+      "deep_gap": 0.15100000000000002,
+      "outcome": "same"
+    },
+    {
+      "game": 1099,
+      "ply": 39,
+      "shallow_gap": 0.903,
+      "deep_gap": 1.19,
+      "outcome": "same"
+    },
+    {
+      "game": 457,
+      "ply": 66,
+      "shallow_gap": 0.606,
+      "deep_gap": 0.6280000000000001,
+      "outcome": "same"
+    },
+    {
+      "game": 82,
+      "ply": 88,
+      "shallow_gap": 0.98,
+      "deep_gap": 0.89,
+      "outcome": "same"
+    },
+    {
+      "game": 706,
+      "ply": 36,
+      "shallow_gap": 0.493,
+      "deep_gap": 0.06799999999999995,
+      "outcome": "same"
+    },
+    {
+      "game": 494,
+      "ply": 28,
+      "shallow_gap": 0.8150000000000001,
+      "deep_gap": 0.964,
+      "outcome": "same"
+    },
+    {
+      "game": 894,
+      "ply": 49,
+      "shallow_gap": 1.001,
+      "deep_gap": 0.998,
+      "outcome": "same"
+    },
+    {
+      "game": 1296,
+      "ply": 93,
+      "shallow_gap": 0.514,
+      "deep_gap": 0.003,
+      "outcome": "near_tie"
+    },
+    {
+      "game": 412,
+      "ply": 36,
+      "shallow_gap": 0.84,
+      "deep_gap": -0.052000000000000005,
+      "outcome": "reverse"
+    },
+    {
+      "game": 952,
+      "ply": 25,
+      "shallow_gap": 0.371,
+      "deep_gap": -0.025000000000000022,
+      "outcome": "reverse"
+    },
+    {
+      "game": 1137,
+      "ply": 21,
+      "shallow_gap": 0.5710000000000001,
+      "deep_gap": 0.1409999999999999,
+      "outcome": "same"
+    },
+    {
+      "game": 415,
+      "ply": 66,
+      "shallow_gap": 0.56,
+      "deep_gap": 0.0,
+      "outcome": "near_tie"
+    },
+    {
+      "game": 382,
+      "ply": 20,
+      "shallow_gap": 0.21999999999999997,
+      "deep_gap": 0.128,
+      "outcome": "same"
+    },
+    {
+      "game": 459,
+      "ply": 27,
+      "shallow_gap": 0.37599999999999995,
+      "deep_gap": 0.14100000000000001,
+      "outcome": "same"
+    },
+    {
+      "game": 602,
+      "ply": 20,
+      "shallow_gap": 0.375,
+      "deep_gap": 0.634,
+      "outcome": "same"
+    },
+    {
+      "game": 1424,
+      "ply": 24,
+      "shallow_gap": 0.48300000000000004,
+      "deep_gap": 0.6819999999999999,
+      "outcome": "same"
+    },
+    {
+      "game": 752,
+      "ply": 33,
+      "shallow_gap": 0.9029999999999999,
+      "deep_gap": 0.845,
+      "outcome": "same"
+    },
+    {
+      "game": 1198,
+      "ply": 34,
+      "shallow_gap": 0.524,
+      "deep_gap": 0.05700000000000002,
+      "outcome": "same"
+    },
+    {
+      "game": 971,
+      "ply": 37,
+      "shallow_gap": 1.061,
+      "deep_gap": 1.166,
+      "outcome": "same"
+    },
+    {
+      "game": 628,
+      "ply": 28,
+      "shallow_gap": 0.21800000000000003,
+      "deep_gap": 0.4119999999999999,
+      "outcome": "same"
+    },
+    {
+      "game": 1329,
+      "ply": 37,
+      "shallow_gap": 0.21400000000000002,
+      "deep_gap": -0.002,
+      "outcome": "near_tie"
+    },
+    {
+      "game": 471,
+      "ply": 19,
+      "shallow_gap": 0.244,
+      "deep_gap": -0.123,
+      "outcome": "reverse"
+    },
+    {
+      "game": 1013,
+      "ply": 25,
+      "shallow_gap": 0.7030000000000001,
+      "deep_gap": 0.42699999999999994,
+      "outcome": "same"
+    },
+    {
+      "game": 1049,
+      "ply": 18,
+      "shallow_gap": 0.5009999999999999,
+      "deep_gap": 0.07899999999999999,
+      "outcome": "same"
+    },
+    {
+      "game": 890,
+      "ply": 22,
+      "shallow_gap": 0.7749999999999999,
+      "deep_gap": 1.412,
+      "outcome": "same"
+    },
+    {
+      "game": 356,
+      "ply": 63,
+      "shallow_gap": 0.998,
+      "deep_gap": 0.998,
+      "outcome": "same"
+    },
+    {
+      "game": 620,
+      "ply": 72,
+      "shallow_gap": 0.972,
+      "deep_gap": 1.0,
+      "outcome": "same"
+    },
+    {
+      "game": 51,
+      "ply": 29,
+      "shallow_gap": 1.007,
+      "deep_gap": 1.085,
+      "outcome": "same"
+    },
+    {
+      "game": 879,
+      "ply": 58,
+      "shallow_gap": 0.268,
+      "deep_gap": 0.0,
+      "outcome": "near_tie"
+    },
+    {
+      "game": 542,
+      "ply": 31,
+      "shallow_gap": 1.7610000000000001,
+      "deep_gap": 1.133,
+      "outcome": "same"
+    },
+    {
+      "game": 39,
+      "ply": 26,
+      "shallow_gap": 0.376,
+      "deep_gap": 0.032,
+      "outcome": "same"
+    },
+    {
+      "game": 649,
+      "ply": 42,
+      "shallow_gap": 1.63,
+      "deep_gap": 2.0,
+      "outcome": "same"
+    },
+    {
+      "game": 28,
+      "ply": 57,
+      "shallow_gap": 0.593,
+      "deep_gap": 0.067,
+      "outcome": "same"
+    },
+    {
+      "game": 1446,
+      "ply": 37,
+      "shallow_gap": 0.246,
+      "deep_gap": 0.0040000000000000036,
+      "outcome": "near_tie"
+    },
+    {
+      "game": 507,
+      "ply": 76,
+      "shallow_gap": 2.0,
+      "deep_gap": 2.0,
+      "outcome": "same"
+    },
+    {
+      "game": 189,
+      "ply": 67,
+      "shallow_gap": 0.962,
+      "deep_gap": 1.01,
+      "outcome": "same"
+    },
+    {
+      "game": 111,
+      "ply": 26,
+      "shallow_gap": 0.31399999999999995,
+      "deep_gap": 0.48,
+      "outcome": "same"
+    },
+    {
+      "game": 318,
+      "ply": 23,
+      "shallow_gap": 1.043,
+      "deep_gap": 1.207,
+      "outcome": "same"
+    },
+    {
+      "game": 1173,
+      "ply": 22,
+      "shallow_gap": 0.35,
+      "deep_gap": 0.6160000000000001,
+      "outcome": "same"
+    },
+    {
+      "game": 547,
+      "ply": 44,
+      "shallow_gap": 2.0,
+      "deep_gap": 1.9969999999999999,
+      "outcome": "same"
+    },
+    {
+      "game": 978,
+      "ply": 20,
+      "shallow_gap": 0.321,
+      "deep_gap": -0.022999999999999965,
+      "outcome": "reverse"
+    },
+    {
+      "game": 872,
+      "ply": 48,
+      "shallow_gap": 0.856,
+      "deep_gap": 0.0,
+      "outcome": "near_tie"
+    },
+    {
+      "game": 1491,
+      "ply": 27,
+      "shallow_gap": 2.0,
+      "deep_gap": 1.999,
+      "outcome": "same"
+    },
+    {
+      "game": 875,
+      "ply": 41,
+      "shallow_gap": 1.375,
+      "deep_gap": 1.883,
+      "outcome": "same"
+    },
+    {
+      "game": 341,
+      "ply": 23,
+      "shallow_gap": 0.438,
+      "deep_gap": 0.44700000000000006,
+      "outcome": "same"
+    },
+    {
+      "game": 506,
+      "ply": 22,
+      "shallow_gap": 0.28,
+      "deep_gap": 0.11600000000000005,
+      "outcome": "same"
+    },
+    {
+      "game": 109,
+      "ply": 56,
+      "shallow_gap": 0.33099999999999996,
+      "deep_gap": 0.39,
+      "outcome": "same"
+    },
+    {
+      "game": 388,
+      "ply": 19,
+      "shallow_gap": 0.385,
+      "deep_gap": 0.5519999999999999,
+      "outcome": "same"
+    },
+    {
+      "game": 44,
+      "ply": 34,
+      "shallow_gap": 0.835,
+      "deep_gap": 0.646,
+      "outcome": "same"
+    },
+    {
+      "game": 21,
+      "ply": 35,
+      "shallow_gap": 0.401,
+      "deep_gap": 0.404,
+      "outcome": "same"
+    },
+    {
+      "game": 438,
+      "ply": 26,
+      "shallow_gap": 0.30999999999999994,
+      "deep_gap": 0.03400000000000003,
+      "outcome": "same"
+    },
+    {
+      "game": 1079,
+      "ply": 18,
+      "shallow_gap": 0.40099999999999997,
+      "deep_gap": 0.235,
+      "outcome": "same"
+    },
+    {
+      "game": 1030,
+      "ply": 38,
+      "shallow_gap": 0.27899999999999997,
+      "deep_gap": 0.004,
+      "outcome": "near_tie"
+    }
+  ]
+}

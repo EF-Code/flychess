@@ -1,0 +1,101 @@
+{
+  "protocol": "flynet-matched-value-controls-v1",
+  "environment": "Google Colab CPU",
+  "torch": "2.14.1+cpu",
+  "torch_threads": 1,
+  "dataset_sha256": "4fad3ca7e4af1453c8785d433d1f2edce2d81189c3a3292b4132a4100462517f",
+  "positions": {
+    "train": 3144,
+    "validation": 360,
+    "test": 336
+  },
+  "steps": 384,
+  "batch": 64,
+  "sorted_pgn_contents_sha256": "b5ad9a0ce239786d0111519f12b2e32c8e7f467a6e4a75422cc6b572b294b4e6",
+  "models": [
+    {
+      "seed": 1701,
+      "arm": "flynet",
+      "parameters": 32129,
+      "test_mae": 0.47271355986595154,
+      "test_mse": 0.3399614989757538,
+      "train_seconds": 5.054,
+      "median_game_p50_us": 12921.5,
+      "wins": 1,
+      "draws": 0,
+      "losses": 3,
+      "unresolved": 8,
+      "checkpoint_sha256": "1ca83bc0befd2ccb7e73f9e2e62a4fa8bbfe8ca1bf32934947b778fdffef017b"
+    },
+    {
+      "seed": 1701,
+      "arm": "rewired",
+      "parameters": 32129,
+      "test_mae": 0.45290902256965637,
+      "test_mse": 0.35893234610557556,
+      "train_seconds": 4.852,
+      "median_game_p50_us": 13124,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "unresolved": 11,
+      "checkpoint_sha256": "4924b233cb25c47607508001fb3d5422c05cf8742b6343cf059218d3721bbc09"
+    },
+    {
+      "seed": 1701,
+      "arm": "dense",
+      "parameters": 32491,
+      "test_mae": 0.4664686620235443,
+      "test_mse": 0.33974719047546387,
+      "train_seconds": 0.677,
+      "median_game_p50_us": 12498.5,
+      "wins": 1,
+      "draws": 0,
+      "losses": 2,
+      "unresolved": 9,
+      "checkpoint_sha256": "ac9c2106f020852ae5f04e663efe597da7ea09bc3676f388fd8e6cd9f276e6dc"
+    },
+    {
+      "seed": 2083,
+      "arm": "flynet",
+      "parameters": 32129,
+      "test_mae": 0.49726206064224243,
+      "test_mse": 0.3728908896446228,
+      "train_seconds": 3.83,
+      "median_game_p50_us": 13786.5,
+      "wins": 0,
+      "draws": 0,
+      "losses": 3,
+      "unresolved": 9,
+      "checkpoint_sha256": "9bb61c8d6a48890a1178fc610a0836984e089b1cb41472fac19707517f40ee19"
+    },
+    {
+      "seed": 2083,
+      "arm": "rewired",
+      "parameters": 32129,
+      "test_mae": 0.4648338556289673,
+      "test_mse": 0.3462352454662323,
+      "train_seconds": 3.778,
+      "median_game_p50_us": 13577.5,
+      "wins": 1,
+      "draws": 0,
+      "losses": 2,
+      "unresolved": 9,
+      "checkpoint_sha256": "c7d8912673cb6f3875bee32cd20140eb0ce09d64b35ca2c44e6dfd863a255744"
+    },
+    {
+      "seed": 2083,
+      "arm": "dense",
+      "parameters": 32491,
+      "test_mae": 0.4457417130470276,
+      "test_mse": 0.3137795329093933,
+      "train_seconds": 0.657,
+      "median_game_p50_us": 12048.5,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "unresolved": 11,
+      "checkpoint_sha256": "8b1d52e7c59667eae35a5a0902f64dd42d244742d887013dd64bf0938073cf75"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "protocol": "flychess-move-proposal-v1",
+  "source": [
+    {
+      "month": "2013-01",
+      "archive_sha256": "aa40b3671fa3cf1072eb182892cd90b0e1e003a4a5943492f64b77e7f3fd1635",
+      "engine_sha256": "6b087694916228c905a5e14db74cca8c7e5643602226af1fa5d42353c455b9f9",
+      "dataset_sha256": "4c8e3ab283863e81be1b6d760d719047fc8c68c7dc87b311a9ce2ab4f1cc8dc2",
+      "sampled_roots": 2537,
+      "positions": 2372,
+      "sampled_games": 640,
+      "positions_per_game": 4,
+      "nodes": 32768,
+      "multipv": 3,
+      "unrestricted": true
+    },
+    {
+      "month": "2013-02",
+      "archive_sha256": "c136acdf343293c45252906fee91e3b561fb26a936979f52dbe04bb649a2fd86",
+      "engine_sha256": "6b087694916228c905a5e14db74cca8c7e5643602226af1fa5d42353c455b9f9",
+      "dataset_sha256": "50b6704dc1f174bae2fc34fbdbb99ab204b069152c0113f4d1e8c8fc1efab1b7",
+      "sampled_roots": 1103,
+      "positions": 1025,
+      "sampled_games": 280,
+      "positions_per_game": 4,
+      "nodes": 32768,
+      "multipv": 3,
+      "unrestricted": true
+    },
+    {
+      "month": "2013-03",
+      "archive_sha256": "89da64fc3c1fe3bfd571d7f626232189f3259aa728b46ea81e5cb8f3fdb34b9e",
+      "engine_sha256": "6b087694916228c905a5e14db74cca8c7e5643602226af1fa5d42353c455b9f9",
+      "dataset_sha256": "ae9fe1933dac21d46f224c764aa11307550c25706f6b639cdfde4a2802c17930",
+      "sampled_roots": 991,
+      "positions": 933,
+      "sampled_games": 250,
+      "positions_per_game": 4,
+      "nodes": 32768,
+      "multipv": 3,
+      "unrestricted": true
+    }
+  ],
+  "train_roots": 3397,
+  "validation_roots": 933,
+  "width": 4,
+  "torch": "2.7.1+cpu",
+  "runs": [
+    {
+      "architecture": "linear",
+      "seed": 1701,
+      "parameters": 54,
+      "selected_epoch": 32,
+      "validation": [
+        {
+          "epoch": 3,
+          "recall_at_4": 0.4983922839164734,
+          "loss": 2.981882095336914
+        },
+        {
+          "epoch": 8,
+          "recall_at_4": 0.5133976340293884,
+          "loss": 2.833477735519409
+        },
+        {
+          "epoch": 16,
+          "recall_at_4": 0.535905659198761,
+          "loss": 2.7762844562530518
+        },
+        {
+          "epoch": 32,
+          "recall_at_4": 0.5423365235328674,
+          "loss": 2.7517552375793457
+        }
+      ],
+      "file": "linear-1701.safetensors",
+      "sha256": "093293aec4b66b50ebd55f8f2101408354822400b28a90f5ba1b09d4d6104e60"
+    },
+    {
+      "architecture": "linear",
+      "seed": 2083,
+      "parameters": 54,
+      "selected_epoch": 32,
+      "validation": [
+        {
+          "epoch": 3,
+          "recall_at_4": 0.48767417669296265,
+          "loss": 3.000269889831543
+        },
+        {
+          "epoch": 8,
+          "recall_at_4": 0.5166130661964417,
+          "loss": 2.8380165100097656
+        },
+        {
+          "epoch": 16,
+          "recall_at_4": 0.5348338484764099,
+          "loss": 2.7779202461242676
+        },
+        {
+          "epoch": 32,
+          "recall_at_4": 0.5444801449775696,
+          "loss": 2.7523555755615234
+        }
+      ],
+      "file": "linear-2083.safetensors",
+      "sha256": "e53ec9ecb4704712c7ef127084434fe3758a770d7deac0da38ae4560cca2d947"
+    },
+    {
+      "architecture": "mlp",
+      "seed": 1701,
+      "parameters": 1761,
+      "selected_epoch": 32,
+      "validation": [
+        {
+          "epoch": 3,
+          "recall_at_4": 0.5412647128105164,
+          "loss": 2.724398374557495
+        },
+        {
+          "epoch": 8,
+          "recall_at_4": 0.5723472833633423,
+          "loss": 2.657027006149292
+        },
+        {
+          "epoch": 16,
+          "recall_at_4": 0.5798499584197998,
+          "loss": 2.6021158695220947
+        },
+        {
+          "epoch": 32,
+          "recall_at_4": 0.5894962549209595,
+          "loss": 2.5609755516052246
+        }
+      ],
+      "file": "mlp-1701.safetensors",
+      "sha256": "87f1a64bee4a09d48791f7c0a24eafa2fe81c9392ce1d269e0f11f619092490f"
+    },
+    {
+      "architecture": "mlp",
+      "seed": 2083,
+      "parameters": 1761,
+      "selected_epoch": 32,
+      "validation": [
+        {
+          "epoch": 3,
+          "recall_at_4": 0.5573419332504272,
+          "loss": 2.7218985557556152
+        },
+        {
+          "epoch": 8,
+          "recall_at_4": 0.5712754726409912,
+          "loss": 2.652121067047119
+        },
+        {
+          "epoch": 16,
+          "recall_at_4": 0.5777063369750977,
+          "loss": 2.6105496883392334
+        },
+        {
+          "epoch": 32,
+          "recall_at_4": 0.6034297943115234,
+          "loss": 2.569828987121582
+        }
+      ],
+      "file": "mlp-2083.safetensors",
+      "sha256": "ab7dbfe19d4337f11fd32ca5b11649477383435caeccb2e79b7392d8ef302e57"
+    }
+  ]
+}
