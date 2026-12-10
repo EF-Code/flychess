@@ -45,6 +45,10 @@ swapped. Against a one-ply material heuristic it lost 18 games; six reached
 the ply cap unresolved. The [match report](docs/paired-opening-arena.md)
 includes the controls, full game records, and reproduction instructions.
 
+The [Stockfish 18 ladder](docs/stockfish18-ladder.md) also evaluates a frozen
+value reranker. See the [strength roadmap](docs/strength-roadmap.md) for the
+evidence, training controls, and match protocol required to claim parity.
+
 ## Run the source checks
 
 From a Python virtual environment, install the development dependencies and run the test suite:
