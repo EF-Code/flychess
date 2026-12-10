@@ -48,7 +48,9 @@ includes the controls, full game records, and reproduction instructions.
 The [Stockfish 18 ladder](docs/stockfish18-ladder.md) also evaluates a frozen
 value reranker. The [matched Colab run](docs/matched-value-controls.md) compared
 FlyNet with rewired and dense value controls; both controls lowered held-out
-value error, but the games did not establish a strength ranking. See the [strength roadmap](docs/strength-roadmap.md) for the
+value error, but the games did not establish a strength ranking. The [game-derived
+value study](docs/game-derived-values.md) tests whether a learned residual
+adds anything beyond material on held positions. See the [strength roadmap](docs/strength-roadmap.md) for the
 evidence, training controls, and match protocol required to claim parity.
 
 ## Run the source checks

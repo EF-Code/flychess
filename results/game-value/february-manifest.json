@@ -1,0 +1,25 @@
+{
+  "protocol": "flynet-game-derived-labels-v1",
+  "archive_sha256": "c136acdf343293c45252906fee91e3b561fb26a936979f52dbe04bb649a2fd86",
+  "engine": {
+    "name": "Stockfish 18",
+    "author": "the Stockfish developers (see AUTHORS file)"
+  },
+  "engine_sha256": "6b087694916228c905a5e14db74cca8c7e5643602226af1fa5d42353c455b9f9",
+  "source_min_rating": 1700,
+  "seed": 55061,
+  "max_positions_per_game": 8,
+  "nodes_requested": 4096,
+  "multipv": 3,
+  "game_order": "first qualifying archive games",
+  "headers_exported": false,
+  "positions": 1897,
+  "games": 240,
+  "candidates": 5588,
+  "positions_by_split": {
+    "test": 140,
+    "train": 1592,
+    "validation": 165
+  },
+  "positions_sha256": "3fdf8634241d0d0ee63ea745ca88d13f12961085f9e9d9426eb4d87b62ef7e83"
+}

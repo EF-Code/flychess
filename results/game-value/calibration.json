@@ -1,0 +1,72 @@
+{
+  "protocol": "flynet-residual-scale-diagnostic-v1",
+  "posthoc": true,
+  "menu": [
+    0.0,
+    0.0625,
+    0.125,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "models": [
+    {
+      "seed": 1701,
+      "chosen_scale": 0.125,
+      "validation_menu_mae": [
+        0.44493162631988525,
+        0.4423883259296417,
+        0.441020131111145,
+        0.44102418422698975,
+        0.44840502738952637,
+        0.4835836887359619
+      ],
+      "mae": {
+        "validation": {
+          "material_only": 0.44493162631988525,
+          "calibrated": 0.441020131111145,
+          "full_residual": 0.4835836887359619
+        },
+        "january_test": {
+          "material_only": 0.4700377583503723,
+          "calibrated": 0.4659896492958069,
+          "full_residual": 0.5189321041107178
+        },
+        "february": {
+          "material_only": 0.49697038531303406,
+          "calibrated": 0.49420061707496643,
+          "full_residual": 0.5346429347991943
+        }
+      }
+    },
+    {
+      "seed": 2083,
+      "chosen_scale": 0.125,
+      "validation_menu_mae": [
+        0.44493162631988525,
+        0.44285377860069275,
+        0.44192513823509216,
+        0.44294679164886475,
+        0.45217064023017883,
+        0.48908740282058716
+      ],
+      "mae": {
+        "validation": {
+          "material_only": 0.44493162631988525,
+          "calibrated": 0.44192513823509216,
+          "full_residual": 0.48908740282058716
+        },
+        "january_test": {
+          "material_only": 0.4700377583503723,
+          "calibrated": 0.46645259857177734,
+          "full_residual": 0.522983729839325
+        },
+        "february": {
+          "material_only": 0.49697038531303406,
+          "calibrated": 0.4948926270008087,
+          "full_residual": 0.5368495583534241
+        }
+      }
+    }
+  ]
+}
