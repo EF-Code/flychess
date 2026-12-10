@@ -396,7 +396,7 @@ def _build_flynet_module():
             nn.init.normal_(self.node_bias, mean=0.0, std=0.02)
             nn.init.constant_(self.node_scale, 0.5)
 
-        def forward(self, features: Any, *, include_activity: bool = False) -> FlyNetForward:
+        def encode_latent(self, features: Any, *, include_activity: bool = False):
             if features.ndim != 2 or features.shape[1] != FLYNET_FEATURES:
                 raise FlyNetFormatError(f"FlyNet features must have shape [batch, {FLYNET_FEATURES}]")
             drive_input = self.encoder(features)
@@ -415,10 +415,18 @@ def _build_flynet_module():
                 if include_activity:
                     activity.append(state)
             latent = self.readout(state[:, self.readout_nodes.to(features.device)])
+            return latent, tuple(activity)
+
+        def evaluate_value(self, features: Any):
+            latent, _ = self.encode_latent(features)
+            return torch.tanh(self.value_head(latent)).squeeze(-1)
+
+        def forward(self, features: Any, *, include_activity: bool = False) -> FlyNetForward:
+            latent, activity = self.encode_latent(features, include_activity=include_activity)
             return FlyNetForward(
                 policy_logits=self.policy_head(latent),
                 value=torch.tanh(self.value_head(latent)).squeeze(-1),
-                activity=tuple(activity),
+                activity=activity,
             )
 
     return _FlyNetModule, torch
