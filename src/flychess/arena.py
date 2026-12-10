@@ -85,12 +85,16 @@ def percentile(values: list[int], fraction: float) -> int | None:
 
 
 def play(opening: tuple[str, str], fly_color: chess.Color, fly: MovePolicy, opponent: MovePolicy, *,
-         opponent_name: str, seed: int, max_plies: int) -> GameResult:
+         opponent_name: str, seed: int, max_plies: int, start_fen: str | None = None) -> GameResult:
     if max_plies < 1:
         raise ValueError("max_plies must be positive")
     opening_name, uci = opening
-    board = chess.Board()
+    board = chess.Board() if start_fen is None else chess.Board(start_fen)
     game = chess.pgn.Game()
+    if start_fen is not None:
+        if not board.is_valid() or board.is_game_over(claim_draw=False):
+            raise ValueError("start position must be valid and nonterminal")
+        game.setup(board)
     game.headers["Event"] = f"FlyNet paired openings v1: {opening_name}"
     game.headers["White"] = "FlyNet" if fly_color else opponent_name
     game.headers["Black"] = opponent_name if fly_color else "FlyNet"

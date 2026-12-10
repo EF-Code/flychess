@@ -43,3 +43,12 @@ def test_invalid_policy_move_and_zero_cap_fail():
     with pytest.raises(ValueError, match="positive"):
         play(OPENINGS[0], chess.WHITE, random_legal(0), random_legal(1),
              opponent_name="random", seed=1, max_plies=0)
+
+
+def test_pgn_starts_from_a_supplied_midgame_position():
+    fen="6k1/5ppp/8/8/8/6P1/5PBP/6K1 w - - 0 33"
+    g=play(("held-position",""),chess.BLACK,random_legal(3),random_legal(4),opponent_name="random",
+           seed=4,max_plies=2,start_fen=fen)
+    replay=chess.pgn.read_game(io.StringIO(g.pgn))
+    assert replay.board().fen()==fen and not replay.errors
+    assert len(list(replay.mainline_moves()))==g.played_plies
