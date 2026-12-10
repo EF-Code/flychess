@@ -28,12 +28,14 @@ def candidates(board, width):
     return [row[-1] for i,row in enumerate(ranked) if i < width or row[0]]
 
 
-def choose_two_ply(board, evaluate, width=4):
+def choose_two_ply(board, evaluate, width=4, *, root_moves=None):
     """Evaluate up to width² nonterminal leaves; maximize the worst reply."""
     root = board.turn
     leaves = []
     records = []
-    moves = candidates(board,width)
+    moves = candidates(board,width) if root_moves is None else list(root_moves)
+    if root_moves is not None and (len(set(moves)) != len(moves) or any(not board.is_legal(m) for m in moves)):
+        raise ValueError("root moves must be distinct and legal")
     if not moves:
         raise ValueError("cannot search a terminal board")
 
