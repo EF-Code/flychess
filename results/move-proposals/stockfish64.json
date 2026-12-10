@@ -1,0 +1,572 @@
+{
+  "engine_sha256": "6b087694916228c905a5e14db74cca8c7e5643602226af1fa5d42353c455b9f9",
+  "stockfish_nodes_requested": 64,
+  "clock_seconds": 2.0,
+  "increment_seconds": 0.03,
+  "max_plies": 260,
+  "starts": [
+    [
+      "middle-01",
+      "r1b2rk1/2b2ppp/8/ppp5/3pPP2/P2P4/1P2B1PP/R1B2RK1 w - - 1 18",
+      "04:1737"
+    ],
+    [
+      "middle-02",
+      "r2qr1k1/5ppp/p2B1b2/1ppP1b2/8/6Q1/PPP2PPP/RN2R1K1 w - - 1 17",
+      "04:1540"
+    ],
+    [
+      "middle-03",
+      "r3k1nr/pp3p1p/3p1qp1/2pPb3/2P1P3/2N1B1P1/PP2Q2P/R3K2R b KQkq - 0 14",
+      "04:381"
+    ],
+    [
+      "middle-04",
+      "2r1rbk1/1p1q1ppp/pB1p1n2/4nN2/4PP2/1P4Q1/P3B1PP/2RR2K1 b - - 0 22",
+      "04:924"
+    ],
+    [
+      "end-01",
+      "8/8/8/1p3p2/pB1K4/P1P5/1k6/1b6 w - - 4 70",
+      "04:425"
+    ],
+    [
+      "end-02",
+      "1k6/2p3p1/1p6/p6r/7P/2Q5/1K6/8 w - - 2 39",
+      "04:1803"
+    ],
+    [
+      "end-03",
+      "3r2k1/2p2pp1/7p/2P5/1q3P2/4N1P1/5Q1P/5BK1 b - - 1 32",
+      "04:975"
+    ],
+    [
+      "end-04",
+      "8/R4pkp/8/3p1r2/8/5P1P/6PK/8 b - - 0 40",
+      "04:1866"
+    ]
+  ],
+  "width": 4,
+  "matches": [
+    {
+      "seed": 1701,
+      "legacy": {
+        "games": 16,
+        "wins": 0,
+        "draws": 2,
+        "losses": 13,
+        "unresolved": 1,
+        "score_fraction_lower": 0.0625,
+        "score_fraction_upper": 0.125
+      },
+      "learned": {
+        "games": 16,
+        "wins": 1,
+        "draws": 2,
+        "losses": 13,
+        "unresolved": 0,
+        "score_fraction_lower": 0.125,
+        "score_fraction_upper": 0.125
+      },
+      "flagged": 0,
+      "paired_delta_bounds": [
+        0.0,
+        0.0625
+      ],
+      "paired_lower_interval": [
+        -0.125,
+        0.15625
+      ],
+      "game_outcomes": {
+        "legacy": [
+          [
+            "middle-01",
+            "white",
+            "loss",
+            "checkmate",
+            94
+          ],
+          [
+            "middle-01",
+            "black",
+            "loss",
+            "checkmate",
+            43
+          ],
+          [
+            "middle-02",
+            "white",
+            "loss",
+            "checkmate",
+            36
+          ],
+          [
+            "middle-02",
+            "black",
+            "loss",
+            "checkmate",
+            63
+          ],
+          [
+            "middle-03",
+            "white",
+            "loss",
+            "checkmate",
+            33
+          ],
+          [
+            "middle-03",
+            "black",
+            "loss",
+            "checkmate",
+            236
+          ],
+          [
+            "middle-04",
+            "white",
+            "loss",
+            "checkmate",
+            47
+          ],
+          [
+            "middle-04",
+            "black",
+            "loss",
+            "checkmate",
+            30
+          ],
+          [
+            "end-01",
+            "white",
+            "loss",
+            "checkmate",
+            84
+          ],
+          [
+            "end-01",
+            "black",
+            "unresolved",
+            "ply_cap",
+            260
+          ],
+          [
+            "end-02",
+            "white",
+            "draw",
+            "fivefold_repetition",
+            30
+          ],
+          [
+            "end-02",
+            "black",
+            "loss",
+            "checkmate",
+            45
+          ],
+          [
+            "end-03",
+            "white",
+            "loss",
+            "checkmate",
+            215
+          ],
+          [
+            "end-03",
+            "black",
+            "loss",
+            "checkmate",
+            18
+          ],
+          [
+            "end-04",
+            "white",
+            "loss",
+            "checkmate",
+            43
+          ],
+          [
+            "end-04",
+            "black",
+            "draw",
+            "fivefold_repetition",
+            144
+          ]
+        ],
+        "learned": [
+          [
+            "middle-01",
+            "white",
+            "loss",
+            "checkmate",
+            54
+          ],
+          [
+            "middle-01",
+            "black",
+            "loss",
+            "checkmate",
+            41
+          ],
+          [
+            "middle-02",
+            "white",
+            "loss",
+            "checkmate",
+            18
+          ],
+          [
+            "middle-02",
+            "black",
+            "loss",
+            "checkmate",
+            23
+          ],
+          [
+            "middle-03",
+            "white",
+            "loss",
+            "checkmate",
+            59
+          ],
+          [
+            "middle-03",
+            "black",
+            "loss",
+            "checkmate",
+            48
+          ],
+          [
+            "middle-04",
+            "white",
+            "win",
+            "checkmate",
+            118
+          ],
+          [
+            "middle-04",
+            "black",
+            "loss",
+            "checkmate",
+            238
+          ],
+          [
+            "end-01",
+            "white",
+            "loss",
+            "checkmate",
+            110
+          ],
+          [
+            "end-01",
+            "black",
+            "draw",
+            "fivefold_repetition",
+            105
+          ],
+          [
+            "end-02",
+            "white",
+            "draw",
+            "fivefold_repetition",
+            232
+          ],
+          [
+            "end-02",
+            "black",
+            "loss",
+            "checkmate",
+            137
+          ],
+          [
+            "end-03",
+            "white",
+            "loss",
+            "checkmate",
+            65
+          ],
+          [
+            "end-03",
+            "black",
+            "loss",
+            "checkmate",
+            126
+          ],
+          [
+            "end-04",
+            "white",
+            "loss",
+            "checkmate",
+            119
+          ],
+          [
+            "end-04",
+            "black",
+            "loss",
+            "checkmate",
+            136
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 2083,
+      "legacy": {
+        "games": 16,
+        "wins": 0,
+        "draws": 2,
+        "losses": 13,
+        "unresolved": 1,
+        "score_fraction_lower": 0.0625,
+        "score_fraction_upper": 0.125
+      },
+      "learned": {
+        "games": 16,
+        "wins": 0,
+        "draws": 0,
+        "losses": 15,
+        "unresolved": 1,
+        "score_fraction_lower": 0.0,
+        "score_fraction_upper": 0.0625
+      },
+      "flagged": 0,
+      "paired_delta_bounds": [
+        -0.125,
+        0.0
+      ],
+      "paired_lower_interval": [
+        -0.25,
+        -0.03125
+      ],
+      "game_outcomes": {
+        "legacy": [
+          [
+            "middle-01",
+            "white",
+            "loss",
+            "checkmate",
+            40
+          ],
+          [
+            "middle-01",
+            "black",
+            "loss",
+            "checkmate",
+            137
+          ],
+          [
+            "middle-02",
+            "white",
+            "loss",
+            "checkmate",
+            42
+          ],
+          [
+            "middle-02",
+            "black",
+            "loss",
+            "checkmate",
+            43
+          ],
+          [
+            "middle-03",
+            "white",
+            "loss",
+            "checkmate",
+            71
+          ],
+          [
+            "middle-03",
+            "black",
+            "loss",
+            "checkmate",
+            54
+          ],
+          [
+            "middle-04",
+            "white",
+            "loss",
+            "checkmate",
+            27
+          ],
+          [
+            "middle-04",
+            "black",
+            "loss",
+            "checkmate",
+            44
+          ],
+          [
+            "end-01",
+            "white",
+            "loss",
+            "checkmate",
+            148
+          ],
+          [
+            "end-01",
+            "black",
+            "draw",
+            "seventyfive_moves",
+            153
+          ],
+          [
+            "end-02",
+            "white",
+            "loss",
+            "checkmate",
+            74
+          ],
+          [
+            "end-02",
+            "black",
+            "loss",
+            "checkmate",
+            67
+          ],
+          [
+            "end-03",
+            "white",
+            "loss",
+            "checkmate",
+            69
+          ],
+          [
+            "end-03",
+            "black",
+            "unresolved",
+            "ply_cap",
+            260
+          ],
+          [
+            "end-04",
+            "white",
+            "draw",
+            "fivefold_repetition",
+            190
+          ],
+          [
+            "end-04",
+            "black",
+            "loss",
+            "checkmate",
+            128
+          ]
+        ],
+        "learned": [
+          [
+            "middle-01",
+            "white",
+            "loss",
+            "checkmate",
+            46
+          ],
+          [
+            "middle-01",
+            "black",
+            "loss",
+            "checkmate",
+            223
+          ],
+          [
+            "middle-02",
+            "white",
+            "loss",
+            "checkmate",
+            136
+          ],
+          [
+            "middle-02",
+            "black",
+            "loss",
+            "checkmate",
+            23
+          ],
+          [
+            "middle-03",
+            "white",
+            "loss",
+            "checkmate",
+            91
+          ],
+          [
+            "middle-03",
+            "black",
+            "loss",
+            "checkmate",
+            72
+          ],
+          [
+            "middle-04",
+            "white",
+            "loss",
+            "checkmate",
+            33
+          ],
+          [
+            "middle-04",
+            "black",
+            "loss",
+            "checkmate",
+            28
+          ],
+          [
+            "end-01",
+            "white",
+            "loss",
+            "checkmate",
+            36
+          ],
+          [
+            "end-01",
+            "black",
+            "unresolved",
+            "ply_cap",
+            260
+          ],
+          [
+            "end-02",
+            "white",
+            "loss",
+            "checkmate",
+            188
+          ],
+          [
+            "end-02",
+            "black",
+            "loss",
+            "checkmate",
+            109
+          ],
+          [
+            "end-03",
+            "white",
+            "loss",
+            "checkmate",
+            115
+          ],
+          [
+            "end-03",
+            "black",
+            "loss",
+            "checkmate",
+            106
+          ],
+          [
+            "end-04",
+            "white",
+            "loss",
+            "checkmate",
+            19
+          ],
+          [
+            "end-04",
+            "black",
+            "loss",
+            "checkmate",
+            158
+          ]
+        ]
+      }
+    }
+  ]
+}

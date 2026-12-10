@@ -51,7 +51,8 @@ FlyNet with rewired and dense value controls; both controls lowered held-out
 value error, but the games did not establish a strength ranking. The [game-derived
 value study](docs/game-derived-values.md) tests whether a learned residual
 adds anything beyond material on held positions. The [sibling-ranking study](docs/sibling-ranking.md)
-compares equal-inventory move rankings and timed games. See the [strength roadmap](docs/strength-roadmap.md) for the
+compares equal-inventory move rankings and timed games. The [full-legal-list proposer](docs/full-legal-move-proposal.md)
+improves shortlist recall and timed play without changing the leaf evaluator. See the [strength roadmap](docs/strength-roadmap.md) for the
 evidence, training controls, and match protocol required to claim parity.
 
 ## Run the source checks
