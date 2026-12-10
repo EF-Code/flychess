@@ -38,6 +38,13 @@ reconstruction. MaleCNS/FlyWire calibration remains a separate provenance-
 locked research track. The legacy artifact adapter is retained only as a
 clearly isolated comparison path in [the comparison runtime note](docs/chessfly-runtime.md).
 
+## Paired-opening baseline
+
+The published checkpoint played 48 games across 12 openings with colors
+swapped. Against a one-ply material heuristic it lost 18 games; six reached
+the ply cap unresolved. The [match report](docs/paired-opening-arena.md)
+includes the controls, full game records, and reproduction instructions.
+
 ## Run the source checks
 
 From a Python virtual environment, install the development dependencies and run the test suite:
