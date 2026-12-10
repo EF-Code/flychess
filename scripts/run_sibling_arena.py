@@ -86,13 +86,14 @@ def make_policy(model, search):
     return policy
 
 
-def timed_game(name, fen, color, seed, challenger, rival, opponent, *, now=time.perf_counter_ns):
+def timed_game(name, fen, color, seed, challenger, rival, opponent, *, now=time.perf_counter_ns,
+               candidate_name="sibling-ranker", event="Flychess sibling ranking"):
     board = chess.Board(fen)
     g = chess.pgn.Game()
     g.setup(board)
-    g.headers["Event"] = f"Flychess sibling ranking: {name}"
-    g.headers["White"] = "sibling-ranker" if color else opponent
-    g.headers["Black"] = opponent if color else "sibling-ranker"
+    g.headers["Event"] = f"{event}: {name}"
+    g.headers["White"] = candidate_name if color else opponent
+    g.headers["Black"] = opponent if color else candidate_name
     g.headers["TimeControl"] = f"{START_SECONDS:g}+{INCREMENT_SECONDS:g}"
     transition = g
     clocks = {turn: round(START_SECONDS*1e9) for turn in chess.COLORS}
