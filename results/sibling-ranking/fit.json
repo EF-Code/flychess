@@ -1,0 +1,101 @@
+{
+  "protocol": "flychess-sibling-rank-v1",
+  "torch": "2.7.1+cpu",
+  "residual_scale": 0.125,
+  "train": {
+    "month": "2013-01",
+    "archive_sha256": "aa40b3671fa3cf1072eb182892cd90b0e1e003a4a5943492f64b77e7f3fd1635",
+    "engine_sha256": "6b087694916228c905a5e14db74cca8c7e5643602226af1fa5d42353c455b9f9",
+    "dataset_sha256": "57e4d0375901855e08073f4084631b26e6fb0f6352c33f61015320db8c6bd0d5",
+    "games_requested": 640,
+    "positions_per_game": 5,
+    "roots": 3174,
+    "equal_inventory_candidates": 3124,
+    "labeled_pairs": 904,
+    "proposal_nodes": 4096,
+    "proposal_multipv": 5,
+    "deep_nodes": 65536,
+    "deep_multipv": 2,
+    "minimum_wdl_gap": 0.12
+  },
+  "validation": {
+    "month": "2013-02",
+    "archive_sha256": "c136acdf343293c45252906fee91e3b561fb26a936979f52dbe04bb649a2fd86",
+    "engine_sha256": "6b087694916228c905a5e14db74cca8c7e5643602226af1fa5d42353c455b9f9",
+    "dataset_sha256": "a33b30dd7e80112d94bcd09a4a08a87645170ccfa0988eb25966f6a08c58ad8b",
+    "games_requested": 240,
+    "positions_per_game": 5,
+    "roots": 1191,
+    "equal_inventory_candidates": 1161,
+    "labeled_pairs": 363,
+    "proposal_nodes": 4096,
+    "proposal_multipv": 5,
+    "deep_nodes": 65536,
+    "deep_multipv": 2,
+    "minimum_wdl_gap": 0.12
+  },
+  "train_pairs": 899,
+  "validation_pairs": 358,
+  "train_games_with_pairs": 484,
+  "validation_games_with_pairs": 191,
+  "runs": [
+    {
+      "seed": 1701,
+      "selected_step": 128,
+      "checkpoints": [
+        {
+          "step": 128,
+          "validation_loss": 0.7107407450675964,
+          "validation_accuracy": 0.5307262569832403
+        },
+        {
+          "step": 384,
+          "validation_loss": 0.7528091669082642,
+          "validation_accuracy": 0.5391061452513967
+        },
+        {
+          "step": 768,
+          "validation_loss": 0.7883204221725464,
+          "validation_accuracy": 0.505586592178771
+        }
+      ],
+      "baseline": {
+        "file": "1701-human_residual.safetensors",
+        "sha256": "f83f5aa0dd776c7ba20c7bea766d7184cfcb0ca50e71df8ff04f240b17fd3baa"
+      },
+      "weights": {
+        "file": "1701-rank.safetensors",
+        "sha256": "638c1a21c89ff81215dceee1211faeb426b9306def506e92f4fa23dccdf190e4"
+      }
+    },
+    {
+      "seed": 2083,
+      "selected_step": 128,
+      "checkpoints": [
+        {
+          "step": 128,
+          "validation_loss": 0.7212284803390503,
+          "validation_accuracy": 0.48324022346368717
+        },
+        {
+          "step": 384,
+          "validation_loss": 0.7426548004150391,
+          "validation_accuracy": 0.5307262569832403
+        },
+        {
+          "step": 768,
+          "validation_loss": 0.7560076117515564,
+          "validation_accuracy": 0.5446927374301676
+        }
+      ],
+      "baseline": {
+        "file": "2083-human_residual.safetensors",
+        "sha256": "7a49a6cfd04ba04f1352cd36008e95fbacf0a3510f4c9d22526ae53f69c7edff"
+      },
+      "weights": {
+        "file": "2083-rank.safetensors",
+        "sha256": "ee6cdfff86e28bddd54ca96e5d0da394e540fde9dc004d67cc462d89160fc293"
+      }
+    }
+  ]
+}

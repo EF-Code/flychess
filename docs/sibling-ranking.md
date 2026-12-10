@@ -37,7 +37,75 @@ the ranking objective without increasing the network's size.
   tactical slots, clocks, and model sizes unchanged. Any follow-up tuned
   using these results requires a different holdout.
 
+## Held-out ranking
+
+The January and February sets contain 899 and 358 usable pairs after
+deduplication. Both seeds selected 128 updates on February log loss.
+March contributed 497 pairs from 270 games:
+
+| Seed | Material | Calibrated | Rank-trained (95% interval) | Gain over calibrated (paired 95% interval) |
+|---|---:|---:|---:|---:|
+| 1701 | 50.0% | 51.7% | 54.7% (50.3–59.1%) | +3.0 pp (−1.2 to +7.1) |
+| 2083 | 50.0% | 48.9% | 52.5% (48.2–56.9%) | +3.6 pp (−0.8 to +7.9) |
+
+The observed gain is consistent in direction but not conclusive versus the
+calibrated checkpoint. These seeds share the same test games; they are not
+two independent replications. Only the first seed's nominal interval excludes
+chance. Rank training also worsened child-score MAE versus calibrated in both
+seeds (0.5029 to 0.5064; 0.5039 to 0.5078), so an improvement in ranking does
+not imply better calibrated leaf values.
+
+The existing width-four search included both siblings in only **48/497**
+test roots (9.7%). It omitted the teacher-preferred sibling on **402/497**
+roots (80.9%). This identifies a search bottleneck on this conditional
+benchmark, not the omission rate of optimal moves in general play.
+
+## Timed matches and search intervention
+
+| Search | Seed | Opponent | W / D / L / capped | Possible score |
+|---|---:|---|---:|---:|
+| two-ply | 1701 | material | 10 / 24 / 7 / 7 | 45.8%–60.4% |
+| two-ply | 1701 | calibrated | 5 / 27 / 5 / 11 | 38.5%–61.5% |
+| two-ply | 2083 | material | 5 / 27 / 5 / 11 | 38.5%–61.5% |
+| two-ply | 2083 | calibrated | 7 / 24 / 4 / 13 | 39.6%–66.7% |
+| quiet-slot | 1701 | material | 9 / 26 / 5 / 8 | 45.8%–62.5% |
+| quiet-slot | 1701 | calibrated | 4 / 30 / 4 / 10 | 39.6%–60.4% |
+| quiet-slot | 2083 | material | 5 / 25 / 6 / 12 | 36.5%–61.5% |
+| quiet-slot | 2083 | calibrated | 7 / 27 / 6 / 8 | 42.7%–59.4% |
+
+The first 192 games did not establish an advantage over either control. The
+quiet-slot check added 192 exploratory games on the same starting positions;
+it is not an independent replication. The bounds above count each capped
+game as either a possible loss or win. They are not confidence intervals.
+Across all 384 games there were 0 clock flags.
+
+Quiet-slot ordering changed the ranker's shortlist on 369 roots for seed
+1701 and 366 for seed 2083. Yet preferred-move inclusion moved from 95/497 to
+94/497 and 95/497 respectively. The slot often changed without recovering
+the stronger move. This is a negative result for this particular search
+change, not evidence that a better candidate generator cannot help.
+
+**Decision:** keep the current default weights. Do not scale the model on
+this evidence. The next experiment should give a policy access to the full
+legal move list and train it to retrieve strong teacher moves into a fixed
+candidate budget. First show retrieval gains on a new month at width four,
+then repeat the paired-clock tournament. Use equal width and CPU budgets
+when comparing search designs.
+
+Artifacts: [fit log](../results/sibling-ranking/fit.json),
+[ranking and uncertainty](../results/sibling-ranking/ranking.json),
+[quiet-slot coverage](../results/sibling-ranking/slot-coverage.json),
+[original arena](../results/sibling-ranking/two-ply.json) and its
+[PGNs](../results/sibling-ranking/two-ply.pgn.gz),
+[quiet-slot arena](../results/sibling-ranking/quiet-slot.json) and its
+[PGNs](../results/sibling-ranking/quiet-slot.pgn.gz). The PGNs retain game
+outcomes but omit wall-clock comments. The reference run used CPU on one
+machine; the accompanying Colab notebook is a reproduction entry point,
+not a separate reference result.
+
 ## Reproduce
+
+Use the [Colab notebook](../notebooks/sibling_ranking.ipynb), or run the commands below.
 
 Use the official [Stockfish 18 binary][sf], [Lichess standard archive][lichess],
 and the frozen residual weights from [the previous experiment](game-derived-values.md).

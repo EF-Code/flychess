@@ -50,7 +50,8 @@ value reranker. The [matched Colab run](docs/matched-value-controls.md) compared
 FlyNet with rewired and dense value controls; both controls lowered held-out
 value error, but the games did not establish a strength ranking. The [game-derived
 value study](docs/game-derived-values.md) tests whether a learned residual
-adds anything beyond material on held positions. See the [strength roadmap](docs/strength-roadmap.md) for the
+adds anything beyond material on held positions. The [sibling-ranking study](docs/sibling-ranking.md)
+compares equal-inventory move rankings and timed games. See the [strength roadmap](docs/strength-roadmap.md) for the
 evidence, training controls, and match protocol required to claim parity.
 
 ## Run the source checks

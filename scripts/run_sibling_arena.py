@@ -48,6 +48,27 @@ def fast_encode(boards):
     return torch.from_numpy(x)
 
 
+def quiet_shortlist(board, score_children):
+    """Replace the last quiet slot only if the sibling evaluator prefers another."""
+    shortlist = candidates(board, WIDTH)
+    # Replace at most one non-tactical slot by a sibling chosen directly by the ranker.
+    quiet = [m for m in sorted(board.legal_moves,key=chess.Move.uci)
+             if not board.is_capture(m) and not m.promotion and not board.gives_check(m)]
+    slots = [i for i,m in enumerate(shortlist) if m in quiet]
+    extras = [m for m in quiet if m not in shortlist]
+    if slots and extras:
+        slot = slots[-1]
+        moves = [shortlist[slot], *extras]
+        boards = [board.copy(stack=False) for _ in moves]
+        for b,m in zip(boards,moves):
+            b.push(m)
+        if len({inventory(b) for b in boards}) != 1:
+            raise ValueError("quiet replacement changed piece inventory")
+        scores = score_children(boards)
+        shortlist[slot] = moves[min(range(len(moves)),key=scores.__getitem__)]
+    return shortlist
+
+
 def make_policy(model, search):
     @torch.inference_mode()
     def values(boards, raw=False):
@@ -59,22 +80,7 @@ def make_policy(model, search):
     def policy(board):
         if search == "two-ply":
             return choose_two_ply(board, values, width=WIDTH)
-        shortlist = candidates(board, WIDTH)
-        # Replace at most one non-tactical slot by a sibling chosen directly by the ranker.
-        quiet = [m for m in sorted(board.legal_moves,key=chess.Move.uci)
-                 if not board.is_capture(m) and not m.promotion and not board.gives_check(m)]
-        slots = [i for i,m in enumerate(shortlist) if m in quiet]
-        extras = [m for m in quiet if m not in shortlist]
-        if slots and extras:
-            slot = slots[-1]
-            moves = [shortlist[slot], *extras]
-            boards = [board.copy(stack=False) for _ in moves]
-            for b,m in zip(boards,moves):
-                b.push(m)
-            if len({inventory(b) for b in boards}) != 1:
-                raise ValueError("quiet replacement changed piece inventory")
-            scores = values(boards, raw=True)
-            shortlist[slot] = moves[min(range(len(moves)),key=scores.__getitem__)]
+        shortlist = quiet_shortlist(board, lambda states: values(states, raw=True))
         return choose_two_ply(board, values, width=WIDTH, root_moves=shortlist)
 
     return policy
