@@ -1,0 +1,277 @@
+{
+  "positions_sha256": "4402811bfd506a23c19ccf093c54551db89bca44e907eb5cb3e771e73ed5be59",
+  "positions": 129,
+  "weights_sha256": {
+    "mlp-1701.safetensors": "87f1a64bee4a09d48791f7c0a24eafa2fe81c9392ce1d269e0f11f619092490f",
+    "1701-human_residual.safetensors": "f83f5aa0dd776c7ba20c7bea766d7184cfcb0ca50e71df8ff04f240b17fd3baa",
+    "mlp-2083.safetensors": "ab7dbfe19d4337f11fd32ca5b11649477383435caeccb2e79b7392d8ef302e57",
+    "2083-human_residual.safetensors": "7a49a6cfd04ba04f1352cd36008e95fbacf0a3510f4c9d22526ae53f69c7edff"
+  },
+  "quiet_and_forcing_top_four": {
+    "quiet": 81,
+    "pawn_quiet": 64,
+    "1701_quiet": 34,
+    "2083_quiet": 32,
+    "forcing": 48,
+    "pawn_forcing": 47,
+    "1701_forcing": 45,
+    "2083_forcing": 46
+  },
+  "paired": {
+    "combined": {
+      "teacher_insert_selected": {
+        "sum": 18,
+        "trials": 96,
+        "games": 32,
+        "game_bootstrap_95": [
+          0.1,
+          0.2828282828282828
+        ]
+      },
+      "ordinary_insert_selected": {
+        "sum": 17,
+        "trials": 96,
+        "games": 32,
+        "game_bootstrap_95": [
+          0.09615384615384616,
+          0.26373626373626374
+        ]
+      },
+      "teacher_insert_selected_all_replies": {
+        "sum": 16,
+        "trials": 96,
+        "games": 32,
+        "game_bootstrap_95": [
+          0.08421052631578947,
+          0.26262626262626265
+        ]
+      },
+      "ordinary_insert_selected_all_replies": {
+        "sum": 15,
+        "trials": 96,
+        "games": 32,
+        "game_bootstrap_95": [
+          0.07954545454545454,
+          0.25
+        ]
+      },
+      "teacher_top3_untouched": {
+        "sum": 23,
+        "trials": 96,
+        "games": 32,
+        "game_bootstrap_95": [
+          0.14,
+          0.35555555555555557
+        ]
+      },
+      "teacher_top3_after_insertion": {
+        "sum": 41,
+        "trials": 96,
+        "games": 32,
+        "game_bootstrap_95": [
+          0.2941041554236374,
+          0.5714285714285714
+        ]
+      },
+      "teacher_top3_ordinary_control": {
+        "sum": 21,
+        "trials": 96,
+        "games": 32,
+        "game_bootstrap_95": [
+          0.12193982220196034,
+          0.32978723404255317
+        ]
+      },
+      "teacher_choice_with_both_reply_widths": 16,
+      "insert_selection_delta_vs_ordinary": {
+        "sum": 1,
+        "trials": 96,
+        "games": 32,
+        "game_bootstrap_95": [
+          -0.07446808510638298,
+          0.09473684210526316
+        ]
+      },
+      "top3_delta_vs_untouched": {
+        "sum": 18,
+        "trials": 96,
+        "games": 32,
+        "game_bootstrap_95": [
+          0.10204081632653061,
+          0.2839506172839506
+        ]
+      },
+      "in_check": 0
+    },
+    "1701": {
+      "teacher_insert_selected": {
+        "sum": 8,
+        "trials": 47,
+        "games": 30,
+        "game_bootstrap_95": [
+          0.07407407407407407,
+          0.2826086956521739
+        ]
+      },
+      "ordinary_insert_selected": {
+        "sum": 8,
+        "trials": 47,
+        "games": 30,
+        "game_bootstrap_95": [
+          0.07272727272727272,
+          0.2894736842105263
+        ]
+      },
+      "teacher_insert_selected_all_replies": {
+        "sum": 8,
+        "trials": 47,
+        "games": 30,
+        "game_bootstrap_95": [
+          0.07407407407407407,
+          0.2826086956521739
+        ]
+      },
+      "ordinary_insert_selected_all_replies": {
+        "sum": 8,
+        "trials": 47,
+        "games": 30,
+        "game_bootstrap_95": [
+          0.07272727272727272,
+          0.2894736842105263
+        ]
+      },
+      "teacher_top3_untouched": {
+        "sum": 12,
+        "trials": 47,
+        "games": 30,
+        "game_bootstrap_95": [
+          0.14,
+          0.3958333333333333
+        ]
+      },
+      "teacher_top3_after_insertion": {
+        "sum": 19,
+        "trials": 47,
+        "games": 30,
+        "game_bootstrap_95": [
+          0.25,
+          0.5714285714285714
+        ]
+      },
+      "teacher_top3_ordinary_control": {
+        "sum": 10,
+        "trials": 47,
+        "games": 30,
+        "game_bootstrap_95": [
+          0.10198979591836736,
+          0.34146341463414637
+        ]
+      },
+      "teacher_choice_with_both_reply_widths": 8,
+      "insert_selection_delta_vs_ordinary": {
+        "sum": 0,
+        "trials": 47,
+        "games": 30,
+        "game_bootstrap_95": [
+          -0.08695652173913043,
+          0.08163265306122448
+        ]
+      },
+      "top3_delta_vs_untouched": {
+        "sum": 7,
+        "trials": 47,
+        "games": 30,
+        "game_bootstrap_95": [
+          0.058823529411764705,
+          0.26
+        ]
+      },
+      "in_check": 0
+    },
+    "2083": {
+      "teacher_insert_selected": {
+        "sum": 10,
+        "trials": 49,
+        "games": 32,
+        "game_bootstrap_95": [
+          0.1111111111111111,
+          0.2978723404255319
+        ]
+      },
+      "ordinary_insert_selected": {
+        "sum": 9,
+        "trials": 49,
+        "games": 32,
+        "game_bootstrap_95": [
+          0.07839366515837105,
+          0.2916666666666667
+        ]
+      },
+      "teacher_insert_selected_all_replies": {
+        "sum": 8,
+        "trials": 49,
+        "games": 32,
+        "game_bootstrap_95": [
+          0.07547169811320754,
+          0.26
+        ]
+      },
+      "ordinary_insert_selected_all_replies": {
+        "sum": 7,
+        "trials": 49,
+        "games": 32,
+        "game_bootstrap_95": [
+          0.05660377358490566,
+          0.2391304347826087
+        ]
+      },
+      "teacher_top3_untouched": {
+        "sum": 11,
+        "trials": 49,
+        "games": 32,
+        "game_bootstrap_95": [
+          0.11764705882352941,
+          0.3469387755102041
+        ]
+      },
+      "teacher_top3_after_insertion": {
+        "sum": 22,
+        "trials": 49,
+        "games": 32,
+        "game_bootstrap_95": [
+          0.3111111111111111,
+          0.5882352941176471
+        ]
+      },
+      "teacher_top3_ordinary_control": {
+        "sum": 11,
+        "trials": 49,
+        "games": 32,
+        "game_bootstrap_95": [
+          0.12,
+          0.3421889952153098
+        ]
+      },
+      "teacher_choice_with_both_reply_widths": 8,
+      "insert_selection_delta_vs_ordinary": {
+        "sum": 1,
+        "trials": 49,
+        "games": 32,
+        "game_bootstrap_95": [
+          -0.1,
+          0.14
+        ]
+      },
+      "top3_delta_vs_untouched": {
+        "sum": 11,
+        "trials": 49,
+        "games": 32,
+        "game_bootstrap_95": [
+          0.125,
+          0.32
+        ]
+      },
+      "in_check": 0
+    }
+  }
+}
