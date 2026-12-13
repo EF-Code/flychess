@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import csv
 import importlib.metadata
 import json
 from pathlib import Path
@@ -52,16 +53,82 @@ def pawn_rank(policy_logits, moves):
     return [m for _, m in sorted(moves, key=lambda p: float(policy_logits[p[0]]), reverse=True)]
 
 
+def score_fly_proposers(report, model_dir):
+    """Attach the two archived proposer seeds to an already labeled diagnostic."""
+    from safetensors.numpy import load_file
+    manifest_file = Path(__file__).resolve().parents[1] / "results" / "move-proposals" / "fit.json"
+    fit = json.loads(manifest_file.read_text())
+    metadata = {}
+    for spec in fit["runs"]:
+        if spec["architecture"] != "mlp":
+            continue
+        key = f"fly_mlp_{spec['seed']}"
+        path = model_dir / spec["file"]
+        if sha(path) != spec["sha256"]:
+            raise ValueError(f"{key}: checkpoint does not match tracked fit report")
+        w = load_file(str(path))
+        expected = {"0.weight": (32, 53), "0.bias": (32,), "2.weight": (1, 32), "2.bias": (1,)}
+        if {k:v.shape for k,v in w.items()} != expected or any(v.dtype != np.float32 for v in w.values()):
+            raise ValueError(f"{key}: unexpected MLP tensor contract")
+        hit, first, groups, pawn_hits = [], [], [], []
+        for r in report["records"]:
+            b = chess.Board(r["fen"])
+            legal, rows, mates = evaluate_features(b)
+            x = np.asarray(rows, dtype=np.float32)
+            hidden = np.tanh(x @ w["0.weight"].T + w["0.bias"])
+            scores = (hidden @ w["2.weight"].T + w["2.bias"])[:,0]
+            if not np.isfinite(scores).all():
+                raise ValueError(f"{key}: nonfinite scores")
+            moves = [m.uci() for m in shortlist(legal, mates, scores)]
+            r["choices"][key] = moves
+            pick = r["candidates"][0]["uci"]
+            hit.append(pick in moves)
+            first.append(pick == moves[0])
+            pawn_hits.append(pick in r["choices"]["pawn_policy"])
+            groups.append(r["game"])
+        report["recall_at_4"][key] = sum(hit)/len(hit)
+        report["preferred_move_agreement"][key] = sum(first)/len(first)
+        metadata[key] = {"checkpoint_sha256":spec["sha256"],
+                         "delta_vs_pawn_recall_at_4":sum(int(a)-int(b) for a,b in zip(hit,pawn_hits,strict=True))/len(hit),
+                         "paired_game_bootstrap_95":bootstrap_delta(hit,pawn_hits,groups)}
+    if len(metadata) != 2:
+        raise RuntimeError("Expected two archived MLP seeds")
+    report["fly_proposers"] = metadata
+    report["fly_fit_sha256"] = sha(manifest_file)
+    return report
+
+
+def write_artifacts(report, output):
+    """Produce compact replay rows and a digest-linked summary."""
+    rows_path = output / "positions.csv"
+    keys = list(report["records"][0]["choices"])
+    with rows_path.open("w", newline="") as f:
+        writer = csv.writer(f, lineterminator="\n")
+        writer.writerow(["game","fen","teacher_top3",*keys])
+        for row in report["records"]:
+            writer.writerow([row["game"],row["fen"]," ".join(c["uci"] for c in row["candidates"]),
+                 *(row["choices"][k] if isinstance(row["choices"][k],str) else " ".join(row["choices"][k]) for k in keys)])
+    summary = {k:v for k,v in report.items() if k != "records"}
+    summary["positions_sha256"] = sha(rows_path)
+    (output / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")
+    return summary
+
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--engine", type=Path, required=True)
     parser.add_argument("--archive", type=Path, required=True, help="Lichess standard May 2013 archive")
     parser.add_argument("--pawn", type=Path, required=True, help="clean upstream Pawn checkout")
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--fly-proposers", type=Path, help="Optional exact MLP checkpoint directory")
     parser.add_argument("--games", type=int, default=48)
+    parser.add_argument("--search-nodes", type=int, nargs="*", default=[16, 64])
     args = parser.parse_args()
     if args.games < 2:
         parser.error("Need at least two source games")
+    if any(n < 2 for n in args.search_nodes) or len(args.search_nodes) != len(set(args.search_nodes)):
+        parser.error("Use unique search budgets of at least two nodes")
     args.out.mkdir(parents=True, exist_ok=True)
     revision, Engine, pawn_legal, load, SearchEngine = use_pawn_checkout(args.pawn)
     weights = (args.pawn / "weights" / "pawn-1m").resolve()
@@ -96,7 +163,7 @@ def main():
     series = {"legacy": naive, "handcrafted": fixed, "pawn_policy": pawn}
     from time import perf_counter
     timings, searched = {}, {}
-    for count in (16, 64):
+    for count in args.search_nodes:
         search = SearchEngine(model, nodes=count, reuse_tree=False)
         start = perf_counter()
         # Same fixed implementation/checkpoint and evaluation batches at both budgets.
@@ -128,7 +195,7 @@ def main():
         "pawn_config_sha256": sha(weights.with_suffix(".json")),
         "mlx": importlib.metadata.version("mlx"), "numpy": np.__version__,
         "positions": len(boards), "games": len(set(groups)), "requested_games": args.games,
-        "search_node_requests": [16, 64], "search_batch_wall_seconds": timings,
+        "search_node_requests": args.search_nodes, "search_batch_wall_seconds": timings,
         "recall_at_4": {k:rate(x) for k,x in top4.items()},
         "preferred_move_agreement": {k:rate(x) for k,x in heads.items()},
         "recall_gain_pawn_over_legacy":diff(top4["pawn_policy"],top4["legacy"]),
@@ -137,9 +204,11 @@ def main():
         "pawn_teacher_underpromotions": sum(bool(t[-1:] in "nbr" and len(t)==5) for t in best),
         "records": records,
     }
+    if args.fly_proposers is not None:
+        score_fly_proposers(out, args.fly_proposers)
     path = args.out / "reference.json"
     path.write_text(json.dumps(out, indent=2) + "\n")
-    print(json.dumps({k:v for k,v in out.items() if k != "records"},indent=2),flush=True)
+    print(json.dumps(write_artifacts(out, args.out),indent=2),flush=True)
 
 
 if __name__ == "__main__":
