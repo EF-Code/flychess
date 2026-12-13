@@ -1,0 +1,68 @@
+{
+  "protocol": "flychess-pawn-reference-2013-05-v1",
+  "source_month": "2013-05",
+  "archive_sha256": "f044607c9f565831524dbedfd474100c8604dba008600bfaf1b7a48ced74c17b",
+  "stockfish_18_sha256": "6b087694916228c905a5e14db74cca8c7e5643602226af1fa5d42353c455b9f9",
+  "stockfish_nodes": 32768,
+  "stockfish_multipv": 3,
+  "pawn_revision": "c93ffef83e51498d5139d794e66a58f93e3e614d",
+  "pawn_weights_sha256": "330720d3a321d8572cc6a805634c88c74c4cfb7fa348c944172b60c9a516f16e",
+  "pawn_config_sha256": "87589ba07bb5fc78ebcff84e733775c2bb1501ffff36d7957f1a8b6493b10098",
+  "mlx": "0.32.5",
+  "numpy": "2.3.5",
+  "positions": 129,
+  "games": 48,
+  "requested_games": 48,
+  "search_node_requests": [],
+  "search_batch_wall_seconds": {},
+  "recall_at_4": {
+    "legacy": 0.3798449612403101,
+    "handcrafted": 0.5193798449612403,
+    "pawn_policy": 0.8604651162790697,
+    "fly_mlp_1701": 0.6124031007751938,
+    "fly_mlp_2083": 0.6046511627906976
+  },
+  "preferred_move_agreement": {
+    "legacy": 0.24806201550387597,
+    "handcrafted": 0.24806201550387597,
+    "pawn_policy": 0.5193798449612403,
+    "fly_mlp_1701": 0.35658914728682173,
+    "fly_mlp_2083": 0.32558139534883723
+  },
+  "recall_gain_pawn_over_legacy": {
+    "delta": 0.4806201550387597,
+    "paired_game_bootstrap_95": [
+      0.39021002710027103,
+      0.5703703703703704
+    ]
+  },
+  "recall_gain_pawn_over_handcrafted": {
+    "delta": 0.34108527131782945,
+    "paired_game_bootstrap_95": [
+      0.2459016393442623,
+      0.4354990298326462
+    ]
+  },
+  "agreement_gain_over_pawn_policy": {},
+  "pawn_teacher_underpromotions": 0,
+  "fly_proposers": {
+    "fly_mlp_1701": {
+      "checkpoint_sha256": "87f1a64bee4a09d48791f7c0a24eafa2fe81c9392ce1d269e0f11f619092490f",
+      "delta_vs_pawn_recall_at_4": -0.24806201550387597,
+      "paired_game_bootstrap_95": [
+        -0.34351741412213743,
+        -0.16029770992366407
+      ]
+    },
+    "fly_mlp_2083": {
+      "checkpoint_sha256": "ab7dbfe19d4337f11fd32ca5b11649477383435caeccb2e79b7392d8ef302e57",
+      "delta_vs_pawn_recall_at_4": -0.2558139534883721,
+      "paired_game_bootstrap_95": [
+        -0.35037449613247634,
+        -0.16417618936567163
+      ]
+    }
+  },
+  "fly_fit_sha256": "29966acd5c5b790b7a33a857207f291b63420266447ff8c5a406fab98609e254",
+  "positions_sha256": "4402811bfd506a23c19ccf093c54551db89bca44e907eb5cb3e771e73ed5be59"
+}
