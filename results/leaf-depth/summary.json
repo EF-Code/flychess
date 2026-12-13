@@ -1,0 +1,66 @@
+{
+  "archive": "june.zst",
+  "archive_sha256": "fef2a88dcdb386eacf02800d119737079d9be154ed986007fe4f8b5bb76741e8",
+  "engine_sha256": "6b087694916228c905a5e14db74cca8c7e5643602226af1fa5d42353c455b9f9",
+  "source_games": 72,
+  "root_candidates": 69,
+  "probe_nodes": 32768,
+  "per_move_nodes": 65536,
+  "minimum_pair_gap_cp": 25,
+  "rows_sha256": "40246f9e5187e41b9cac6e50fe04e6e5fece24648a3cddc1bdcc3fc361af0b92",
+  "checkpoints": {
+    "mlp-2083.safetensors": "ab7dbfe19d4337f11fd32ca5b11649477383435caeccb2e79b7392d8ef302e57",
+    "mlp-1701.safetensors": "87f1a64bee4a09d48791f7c0a24eafa2fe81c9392ce1d269e0f11f619092490f",
+    "2083-human_residual.safetensors": "7a49a6cfd04ba04f1352cd36008e95fbacf0a3510f4c9d22526ae53f69c7edff",
+    "1701-human_residual.safetensors": "f83f5aa0dd776c7ba20c7bea766d7184cfcb0ca50e71df8ff04f240b17fd3baa"
+  },
+  "quiet_roots": 51,
+  "trial_roots": 25,
+  "trials": 48,
+  "arms": {
+    "learned_2": {
+      "cp_trials": 46,
+      "best": 9,
+      "within_25cp": 13,
+      "regret_mean_cp": 105.17391304347827,
+      "regret_median_cp": 49.5,
+      "target_picks": 9,
+      "decisive_pairs": 217,
+      "concordant_pairs": 107,
+      "model_ties": 0
+    },
+    "learned_3": {
+      "cp_trials": 46,
+      "best": 16,
+      "within_25cp": 20,
+      "regret_mean_cp": 86.06521739130434,
+      "regret_median_cp": 36.0,
+      "target_picks": 16,
+      "decisive_pairs": 217,
+      "concordant_pairs": 123,
+      "model_ties": 2
+    },
+    "learned_4": {
+      "cp_trials": 46,
+      "best": 8,
+      "within_25cp": 14,
+      "regret_mean_cp": 86.19565217391305,
+      "regret_median_cp": 50.0,
+      "target_picks": 9,
+      "decisive_pairs": 217,
+      "concordant_pairs": 119,
+      "model_ties": 2
+    },
+    "material_2": {
+      "cp_trials": 46,
+      "best": 4,
+      "within_25cp": 6,
+      "regret_mean_cp": 138.1304347826087,
+      "regret_median_cp": 70.0,
+      "target_picks": 2,
+      "decisive_pairs": 217,
+      "concordant_pairs": 54,
+      "model_ties": 112
+    }
+  }
+}
