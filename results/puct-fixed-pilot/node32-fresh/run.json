@@ -1,0 +1,721 @@
+{
+  "source_roots_sha256": "656c796493dc297687393068e8bd07f76fb3ed4c39c96877229b6ad3204a66e6",
+  "starts": [
+    {
+      "game": 188,
+      "fen": "r3k2r/1pp3pp/p1p1bn2/4p1B1/4PP2/N7/PPP3PP/R4RK1 w - - 1 13"
+    },
+    {
+      "game": 232,
+      "fen": "r3kbnr/p2b2pp/1q2pp2/2ppP3/3P1P2/2N2N2/PP4PP/R1BQK2R w KQkq - 2 11"
+    },
+    {
+      "game": 309,
+      "fen": "2kr3r/pbpp1ppp/1p5q/8/2Q1N3/2P2P2/P1K4P/R6R b - - 0 20"
+    },
+    {
+      "game": 216,
+      "fen": "1rbq1rk1/1p2pp1p/p2p2p1/2p4n/P1B1PP2/2NPQ3/1PP3PP/R4RK1 b - - 0 14"
+    },
+    {
+      "game": 306,
+      "fen": "r2qk2r/2p3bp/b2p2p1/2pP1p2/p1P1p3/2PB1N2/P1Q2PPP/R3K2R w KQkq - 0 18"
+    },
+    {
+      "game": 101,
+      "fen": "rn1q1rk1/ppp3pp/3b1n2/3p1bB1/3Pp3/1NP5/PP1NBPPP/R2QK2R b KQ - 4 10"
+    },
+    {
+      "game": 255,
+      "fen": "5rk1/5ppp/2p5/p7/2Q5/2N4P/1q3PP1/3R2K1 w - - 3 39"
+    },
+    {
+      "game": 176,
+      "fen": "r5k1/p2r1Np1/Q5np/R1p5/8/4P3/1q4PP/5RK1 w - - 1 27"
+    }
+  ],
+  "puct_nodes": 32,
+  "clock_seconds": 2,
+  "increment_seconds": 0.03,
+  "ply_cap": 180,
+  "games": [
+    {
+      "game": 188,
+      "fen": "r3k2r/1pp3pp/p1p1bn2/4p1B1/4PP2/N7/PPP3PP/R4RK1 w - - 1 13",
+      "seed": 1701,
+      "puct_color": "white",
+      "result": "win",
+      "termination": "checkmate",
+      "flagged": null,
+      "plies": 105,
+      "mean_puct_expanded": 29.660377358490567,
+      "move_ms": {
+        "puct": {
+          "median": 21.972751,
+          "p95": 37.233820599999994
+        },
+        "two_ply": {
+          "median": 2.7556625,
+          "p95": 3.2784835999999995
+        }
+      }
+    },
+    {
+      "game": 188,
+      "fen": "r3k2r/1pp3pp/p1p1bn2/4p1B1/4PP2/N7/PPP3PP/R4RK1 w - - 1 13",
+      "seed": 1701,
+      "puct_color": "black",
+      "result": "draw",
+      "termination": "fivefold_repetition",
+      "flagged": null,
+      "plies": 38,
+      "mean_puct_expanded": 31.526315789473685,
+      "move_ms": {
+        "puct": {
+          "median": 22.531843,
+          "p95": 26.450882899999996
+        },
+        "two_ply": {
+          "median": 2.304068,
+          "p95": 2.8736788
+        }
+      }
+    },
+    {
+      "game": 188,
+      "fen": "r3k2r/1pp3pp/p1p1bn2/4p1B1/4PP2/N7/PPP3PP/R4RK1 w - - 1 13",
+      "seed": 2083,
+      "puct_color": "white",
+      "result": "draw",
+      "termination": "fivefold_repetition",
+      "flagged": null,
+      "plies": 69,
+      "mean_puct_expanded": 31.314285714285713,
+      "move_ms": {
+        "puct": {
+          "median": 24.444422,
+          "p95": 32.06031689999999
+        },
+        "two_ply": {
+          "median": 2.7736840000000003,
+          "p95": 3.2113576
+        }
+      }
+    },
+    {
+      "game": 188,
+      "fen": "r3k2r/1pp3pp/p1p1bn2/4p1B1/4PP2/N7/PPP3PP/R4RK1 w - - 1 13",
+      "seed": 2083,
+      "puct_color": "black",
+      "result": "unresolved",
+      "termination": "ply_cap",
+      "flagged": null,
+      "plies": 180,
+      "mean_puct_expanded": 30.644444444444446,
+      "move_ms": {
+        "puct": {
+          "median": 24.9239025,
+          "p95": 37.03364565
+        },
+        "two_ply": {
+          "median": 3.23256,
+          "p95": 6.5755405
+        }
+      }
+    },
+    {
+      "game": 232,
+      "fen": "r3kbnr/p2b2pp/1q2pp2/2ppP3/3P1P2/2N2N2/PP4PP/R1BQK2R w KQkq - 2 11",
+      "seed": 1701,
+      "puct_color": "white",
+      "result": "loss",
+      "termination": "checkmate",
+      "flagged": null,
+      "plies": 34,
+      "mean_puct_expanded": 30.235294117647058,
+      "move_ms": {
+        "puct": {
+          "median": 33.528824,
+          "p95": 42.146564399999995
+        },
+        "two_ply": {
+          "median": 2.79095,
+          "p95": 3.1815469999999997
+        }
+      }
+    },
+    {
+      "game": 232,
+      "fen": "r3kbnr/p2b2pp/1q2pp2/2ppP3/3P1P2/2N2N2/PP4PP/R1BQK2R w KQkq - 2 11",
+      "seed": 1701,
+      "puct_color": "black",
+      "result": "draw",
+      "termination": "fivefold_repetition",
+      "flagged": null,
+      "plies": 164,
+      "mean_puct_expanded": 31.134146341463413,
+      "move_ms": {
+        "puct": {
+          "median": 26.0147795,
+          "p95": 38.20044475
+        },
+        "two_ply": {
+          "median": 3.249836,
+          "p95": 5.182085450000001
+        }
+      }
+    },
+    {
+      "game": 232,
+      "fen": "r3kbnr/p2b2pp/1q2pp2/2ppP3/3P1P2/2N2N2/PP4PP/R1BQK2R w KQkq - 2 11",
+      "seed": 2083,
+      "puct_color": "white",
+      "result": "loss",
+      "termination": "checkmate",
+      "flagged": null,
+      "plies": 34,
+      "mean_puct_expanded": 30.58823529411765,
+      "move_ms": {
+        "puct": {
+          "median": 33.901475,
+          "p95": 40.7868846
+        },
+        "two_ply": {
+          "median": 2.94962,
+          "p95": 8.502520599999983
+        }
+      }
+    },
+    {
+      "game": 232,
+      "fen": "r3kbnr/p2b2pp/1q2pp2/2ppP3/3P1P2/2N2N2/PP4PP/R1BQK2R w KQkq - 2 11",
+      "seed": 2083,
+      "puct_color": "black",
+      "result": "unresolved",
+      "termination": "ply_cap",
+      "flagged": null,
+      "plies": 180,
+      "mean_puct_expanded": 30.22222222222222,
+      "move_ms": {
+        "puct": {
+          "median": 26.0728375,
+          "p95": 35.12870565
+        },
+        "two_ply": {
+          "median": 3.4555309999999997,
+          "p95": 5.010511500000001
+        }
+      }
+    },
+    {
+      "game": 309,
+      "fen": "2kr3r/pbpp1ppp/1p5q/8/2Q1N3/2P2P2/P1K4P/R6R b - - 0 20",
+      "seed": 1701,
+      "puct_color": "white",
+      "result": "loss",
+      "termination": "checkmate",
+      "flagged": null,
+      "plies": 21,
+      "mean_puct_expanded": 29.1,
+      "move_ms": {
+        "puct": {
+          "median": 34.103098,
+          "p95": 37.13022685
+        },
+        "two_ply": {
+          "median": 2.314644,
+          "p95": 2.61129
+        }
+      }
+    },
+    {
+      "game": 309,
+      "fen": "2kr3r/pbpp1ppp/1p5q/8/2Q1N3/2P2P2/P1K4P/R6R b - - 0 20",
+      "seed": 1701,
+      "puct_color": "black",
+      "result": "unresolved",
+      "termination": "ply_cap",
+      "flagged": null,
+      "plies": 180,
+      "mean_puct_expanded": 31.68888888888889,
+      "move_ms": {
+        "puct": {
+          "median": 23.8295305,
+          "p95": 38.79732709999999
+        },
+        "two_ply": {
+          "median": 3.714581,
+          "p95": 5.924610649999999
+        }
+      }
+    },
+    {
+      "game": 309,
+      "fen": "2kr3r/pbpp1ppp/1p5q/8/2Q1N3/2P2P2/P1K4P/R6R b - - 0 20",
+      "seed": 2083,
+      "puct_color": "white",
+      "result": "loss",
+      "termination": "checkmate",
+      "flagged": null,
+      "plies": 37,
+      "mean_puct_expanded": 28.055555555555557,
+      "move_ms": {
+        "puct": {
+          "median": 31.164821000000003,
+          "p95": 39.221541599999995
+        },
+        "two_ply": {
+          "median": 2.379952,
+          "p95": 2.8463735999999997
+        }
+      }
+    },
+    {
+      "game": 309,
+      "fen": "2kr3r/pbpp1ppp/1p5q/8/2Q1N3/2P2P2/P1K4P/R6R b - - 0 20",
+      "seed": 2083,
+      "puct_color": "black",
+      "result": "unresolved",
+      "termination": "ply_cap",
+      "flagged": null,
+      "plies": 180,
+      "mean_puct_expanded": 31.08888888888889,
+      "move_ms": {
+        "puct": {
+          "median": 23.451932,
+          "p95": 31.2611098
+        },
+        "two_ply": {
+          "median": 3.323457,
+          "p95": 6.7163216
+        }
+      }
+    },
+    {
+      "game": 216,
+      "fen": "1rbq1rk1/1p2pp1p/p2p2p1/2p4n/P1B1PP2/2NPQ3/1PP3PP/R4RK1 b - - 0 14",
+      "seed": 1701,
+      "puct_color": "white",
+      "result": "win",
+      "termination": "checkmate",
+      "flagged": null,
+      "plies": 38,
+      "mean_puct_expanded": 28.210526315789473,
+      "move_ms": {
+        "puct": {
+          "median": 36.095127,
+          "p95": 42.6128101
+        },
+        "two_ply": {
+          "median": 3.313768,
+          "p95": 3.859947399999999
+        }
+      }
+    },
+    {
+      "game": 216,
+      "fen": "1rbq1rk1/1p2pp1p/p2p2p1/2p4n/P1B1PP2/2NPQ3/1PP3PP/R4RK1 b - - 0 14",
+      "seed": 1701,
+      "puct_color": "black",
+      "result": "unresolved",
+      "termination": "ply_cap",
+      "flagged": null,
+      "plies": 180,
+      "mean_puct_expanded": 30.31111111111111,
+      "move_ms": {
+        "puct": {
+          "median": 25.481672,
+          "p95": 36.72762735
+        },
+        "two_ply": {
+          "median": 2.987386,
+          "p95": 6.02987515
+        }
+      }
+    },
+    {
+      "game": 216,
+      "fen": "1rbq1rk1/1p2pp1p/p2p2p1/2p4n/P1B1PP2/2NPQ3/1PP3PP/R4RK1 b - - 0 14",
+      "seed": 2083,
+      "puct_color": "white",
+      "result": "loss",
+      "termination": "checkmate",
+      "flagged": null,
+      "plies": 111,
+      "mean_puct_expanded": 31.145454545454545,
+      "move_ms": {
+        "puct": {
+          "median": 36.718354,
+          "p95": 49.887503699999996
+        },
+        "two_ply": {
+          "median": 3.2149834999999998,
+          "p95": 5.259133
+        }
+      }
+    },
+    {
+      "game": 216,
+      "fen": "1rbq1rk1/1p2pp1p/p2p2p1/2p4n/P1B1PP2/2NPQ3/1PP3PP/R4RK1 b - - 0 14",
+      "seed": 2083,
+      "puct_color": "black",
+      "result": "win",
+      "termination": "checkmate",
+      "flagged": null,
+      "plies": 65,
+      "mean_puct_expanded": 30.484848484848484,
+      "move_ms": {
+        "puct": {
+          "median": 29.937148,
+          "p95": 35.5187452
+        },
+        "two_ply": {
+          "median": 2.9177910000000002,
+          "p95": 3.4504128499999998
+        }
+      }
+    },
+    {
+      "game": 306,
+      "fen": "r2qk2r/2p3bp/b2p2p1/2pP1p2/p1P1p3/2PB1N2/P1Q2PPP/R3K2R w KQkq - 0 18",
+      "seed": 1701,
+      "puct_color": "white",
+      "result": "win",
+      "termination": "checkmate",
+      "flagged": null,
+      "plies": 43,
+      "mean_puct_expanded": 27.727272727272727,
+      "move_ms": {
+        "puct": {
+          "median": 32.0958175,
+          "p95": 45.20971204999999
+        },
+        "two_ply": {
+          "median": 3.019365,
+          "p95": 4.174823
+        }
+      }
+    },
+    {
+      "game": 306,
+      "fen": "r2qk2r/2p3bp/b2p2p1/2pP1p2/p1P1p3/2PB1N2/P1Q2PPP/R3K2R w KQkq - 0 18",
+      "seed": 1701,
+      "puct_color": "black",
+      "result": "win",
+      "termination": "checkmate",
+      "flagged": null,
+      "plies": 20,
+      "mean_puct_expanded": 25.2,
+      "move_ms": {
+        "puct": {
+          "median": 31.2627735,
+          "p95": 38.444052449999994
+        },
+        "two_ply": {
+          "median": 2.6077195,
+          "p95": 3.2028647999999995
+        }
+      }
+    },
+    {
+      "game": 306,
+      "fen": "r2qk2r/2p3bp/b2p2p1/2pP1p2/p1P1p3/2PB1N2/P1Q2PPP/R3K2R w KQkq - 0 18",
+      "seed": 2083,
+      "puct_color": "white",
+      "result": "loss",
+      "termination": "checkmate",
+      "flagged": null,
+      "plies": 12,
+      "mean_puct_expanded": 26.333333333333332,
+      "move_ms": {
+        "puct": {
+          "median": 31.449034,
+          "p95": 33.3120605
+        },
+        "two_ply": {
+          "median": 2.354579,
+          "p95": 2.4180345
+        }
+      }
+    },
+    {
+      "game": 306,
+      "fen": "r2qk2r/2p3bp/b2p2p1/2pP1p2/p1P1p3/2PB1N2/P1Q2PPP/R3K2R w KQkq - 0 18",
+      "seed": 2083,
+      "puct_color": "black",
+      "result": "win",
+      "termination": "checkmate",
+      "flagged": null,
+      "plies": 42,
+      "mean_puct_expanded": 27.047619047619047,
+      "move_ms": {
+        "puct": {
+          "median": 29.946602,
+          "p95": 48.734856
+        },
+        "two_ply": {
+          "median": 2.656008,
+          "p95": 4.413082
+        }
+      }
+    },
+    {
+      "game": 101,
+      "fen": "rn1q1rk1/ppp3pp/3b1n2/3p1bB1/3Pp3/1NP5/PP1NBPPP/R2QK2R b KQ - 4 10",
+      "seed": 1701,
+      "puct_color": "white",
+      "result": "win",
+      "termination": "checkmate",
+      "flagged": null,
+      "plies": 56,
+      "mean_puct_expanded": 28.821428571428573,
+      "move_ms": {
+        "puct": {
+          "median": 38.313783,
+          "p95": 53.45015784999999
+        },
+        "two_ply": {
+          "median": 3.5180545,
+          "p95": 5.104705
+        }
+      }
+    },
+    {
+      "game": 101,
+      "fen": "rn1q1rk1/ppp3pp/3b1n2/3p1bB1/3Pp3/1NP5/PP1NBPPP/R2QK2R b KQ - 4 10",
+      "seed": 1701,
+      "puct_color": "black",
+      "result": "loss",
+      "termination": "checkmate",
+      "flagged": null,
+      "plies": 36,
+      "mean_puct_expanded": 30.833333333333332,
+      "move_ms": {
+        "puct": {
+          "median": 38.141968000000006,
+          "p95": 61.31429374999996
+        },
+        "two_ply": {
+          "median": 2.9014675,
+          "p95": 4.70436475
+        }
+      }
+    },
+    {
+      "game": 101,
+      "fen": "rn1q1rk1/ppp3pp/3b1n2/3p1bB1/3Pp3/1NP5/PP1NBPPP/R2QK2R b KQ - 4 10",
+      "seed": 2083,
+      "puct_color": "white",
+      "result": "unresolved",
+      "termination": "ply_cap",
+      "flagged": null,
+      "plies": 180,
+      "mean_puct_expanded": 31.044444444444444,
+      "move_ms": {
+        "puct": {
+          "median": 31.1008945,
+          "p95": 40.46160675
+        },
+        "two_ply": {
+          "median": 3.4314945,
+          "p95": 7.125973599999999
+        }
+      }
+    },
+    {
+      "game": 101,
+      "fen": "rn1q1rk1/ppp3pp/3b1n2/3p1bB1/3Pp3/1NP5/PP1NBPPP/R2QK2R b KQ - 4 10",
+      "seed": 2083,
+      "puct_color": "black",
+      "result": "unresolved",
+      "termination": "ply_cap",
+      "flagged": null,
+      "plies": 180,
+      "mean_puct_expanded": 31.9,
+      "move_ms": {
+        "puct": {
+          "median": 29.062442,
+          "p95": 38.5571389
+        },
+        "two_ply": {
+          "median": 3.394755,
+          "p95": 6.02219045
+        }
+      }
+    },
+    {
+      "game": 255,
+      "fen": "5rk1/5ppp/2p5/p7/2Q5/2N4P/1q3PP1/3R2K1 w - - 3 39",
+      "seed": 1701,
+      "puct_color": "white",
+      "result": "win",
+      "termination": "checkmate",
+      "flagged": null,
+      "plies": 13,
+      "mean_puct_expanded": 22.142857142857142,
+      "move_ms": {
+        "puct": {
+          "median": 28.911315,
+          "p95": 35.179981
+        },
+        "two_ply": {
+          "median": 2.4741135,
+          "p95": 2.6460827499999997
+        }
+      }
+    },
+    {
+      "game": 255,
+      "fen": "5rk1/5ppp/2p5/p7/2Q5/2N4P/1q3PP1/3R2K1 w - - 3 39",
+      "seed": 1701,
+      "puct_color": "black",
+      "result": "loss",
+      "termination": "checkmate",
+      "flagged": null,
+      "plies": 9,
+      "mean_puct_expanded": 30.25,
+      "move_ms": {
+        "puct": {
+          "median": 33.6165205,
+          "p95": 33.7173116
+        },
+        "two_ply": {
+          "median": 2.640043,
+          "p95": 2.692581
+        }
+      }
+    },
+    {
+      "game": 255,
+      "fen": "5rk1/5ppp/2p5/p7/2Q5/2N4P/1q3PP1/3R2K1 w - - 3 39",
+      "seed": 2083,
+      "puct_color": "white",
+      "result": "win",
+      "termination": "checkmate",
+      "flagged": null,
+      "plies": 13,
+      "mean_puct_expanded": 22.0,
+      "move_ms": {
+        "puct": {
+          "median": 34.161316,
+          "p95": 37.6013442
+        },
+        "two_ply": {
+          "median": 2.699603,
+          "p95": 2.8084495
+        }
+      }
+    },
+    {
+      "game": 255,
+      "fen": "5rk1/5ppp/2p5/p7/2Q5/2N4P/1q3PP1/3R2K1 w - - 3 39",
+      "seed": 2083,
+      "puct_color": "black",
+      "result": "draw",
+      "termination": "fivefold_repetition",
+      "flagged": null,
+      "plies": 129,
+      "mean_puct_expanded": 30.234375,
+      "move_ms": {
+        "puct": {
+          "median": 24.380465,
+          "p95": 36.16174484999999
+        },
+        "two_ply": {
+          "median": 3.147537,
+          "p95": 5.1556902000000004
+        }
+      }
+    },
+    {
+      "game": 176,
+      "fen": "r5k1/p2r1Np1/Q5np/R1p5/8/4P3/1q4PP/5RK1 w - - 1 27",
+      "seed": 1701,
+      "puct_color": "white",
+      "result": "win",
+      "termination": "checkmate",
+      "flagged": null,
+      "plies": 11,
+      "mean_puct_expanded": 24.5,
+      "move_ms": {
+        "puct": {
+          "median": 40.110114499999995,
+          "p95": 48.141903
+        },
+        "two_ply": {
+          "median": 2.264227,
+          "p95": 4.5498758
+        }
+      }
+    },
+    {
+      "game": 176,
+      "fen": "r5k1/p2r1Np1/Q5np/R1p5/8/4P3/1q4PP/5RK1 w - - 1 27",
+      "seed": 1701,
+      "puct_color": "black",
+      "result": "loss",
+      "termination": "checkmate",
+      "flagged": null,
+      "plies": 27,
+      "mean_puct_expanded": 29.384615384615383,
+      "move_ms": {
+        "puct": {
+          "median": 47.049404,
+          "p95": 59.0676898
+        },
+        "two_ply": {
+          "median": 2.8350675,
+          "p95": 4.28754005
+        }
+      }
+    },
+    {
+      "game": 176,
+      "fen": "r5k1/p2r1Np1/Q5np/R1p5/8/4P3/1q4PP/5RK1 w - - 1 27",
+      "seed": 2083,
+      "puct_color": "white",
+      "result": "win",
+      "termination": "checkmate",
+      "flagged": null,
+      "plies": 13,
+      "mean_puct_expanded": 25.571428571428573,
+      "move_ms": {
+        "puct": {
+          "median": 30.198211,
+          "p95": 37.7380238
+        },
+        "two_ply": {
+          "median": 1.4134069999999999,
+          "p95": 2.915283
+        }
+      }
+    },
+    {
+      "game": 176,
+      "fen": "r5k1/p2r1Np1/Q5np/R1p5/8/4P3/1q4PP/5RK1 w - - 1 27",
+      "seed": 2083,
+      "puct_color": "black",
+      "result": "loss",
+      "termination": "checkmate",
+      "flagged": null,
+      "plies": 15,
+      "mean_puct_expanded": 31.571428571428573,
+      "move_ms": {
+        "puct": {
+          "median": 31.361873,
+          "p95": 37.885041199999996
+        },
+        "two_ply": {
+          "median": 2.2497610000000003,
+          "p95": 2.62815935
+        }
+      }
+    }
+  ],
+  "checkpoints": {
+    "mlp-2083.safetensors": "ab7dbfe19d4337f11fd32ca5b11649477383435caeccb2e79b7392d8ef302e57",
+    "mlp-1701.safetensors": "87f1a64bee4a09d48791f7c0a24eafa2fe81c9392ce1d269e0f11f619092490f",
+    "2083-human_residual.safetensors": "7a49a6cfd04ba04f1352cd36008e95fbacf0a3510f4c9d22526ae53f69c7edff",
+    "1701-human_residual.safetensors": "f83f5aa0dd776c7ba20c7bea766d7184cfcb0ca50e71df8ff04f240b17fd3baa"
+  }
+}

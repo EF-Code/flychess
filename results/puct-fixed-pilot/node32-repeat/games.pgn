@@ -1,0 +1,223 @@
+[Event "FlyChess fixed checkpoint PUCT pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "PUCT"]
+[Black "two-ply"]
+[Result "1-0"]
+[FEN "r2q1rk1/pp2ppbp/3p1np1/4n1B1/2P5/2NBP2P/PP3PP1/R2QK2R b KQ - 2 12"]
+[SetUp "1"]
+[TimeControl "2+0.03"]
+[Termination "checkmate"]
+
+12... Nxd3+ 13. Qxd3 Qa5 14. Bh4 g5 15. Bg3 d5 16. cxd5 Rfc8 17. O-O-O Qb4 18. a3 Qa5 19. b4 Qxa3+ 20. Kd2 Qxb4 21. Rb1 Qc5 22. Rxb7 e6 23. dxe6 g4 24. exf7+ Kf8 25. hxg4 Nxg4 26. Rxh7 Bxc3+ 27. Kd1 Nf6 28. Rh8+ Kg7 29. f8=Q# 1-0
+
+[Event "FlyChess fixed checkpoint PUCT pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "two-ply"]
+[Black "PUCT"]
+[Result "1/2-1/2"]
+[FEN "r2q1rk1/pp2ppbp/3p1np1/4n1B1/2P5/2NBP2P/PP3PP1/R2QK2R b KQ - 2 12"]
+[SetUp "1"]
+[TimeControl "2+0.03"]
+[Termination "fivefold_repetition"]
+
+12... Nxd3+ 13. Qxd3 Rc8 14. Bxf6 Bxf6 15. Nd5 Bxb2 16. Rd1 Qa5+ 17. Kf1 Qxa2 18. Nxe7+ Kg7 19. Nxc8 Rxc8 20. Qxd6 Qxc4+ 21. Ke1 Bc3+ 22. Rd2 Bxd2+ 23. Qxd2 Qc1+ 24. Qxc1 Rxc1+ 25. Kd2 Rxh1 26. Kc3 Rc1+ 27. Kb3 Rb1+ 28. Kc3 Rc1+ 29. Kb3 Rb1+ 30. Kc3 Rc1+ 31. Kb3 Rb1+ 32. Kc3 Rc1+ 33. Kb3 Rb1+ 34. Kc3 f6 35. h4 Rc1+ 36. Kb3 Rb1+ 37. Kc3 Rc1+ 38. Kb3 Rb1+ 39. Kc3 Rc1+ 40. Kb3 Rb1+ 41. Kc3 Rc1+ 42. Kb3 Rb1+ 43. Kc3 1/2-1/2
+
+[Event "FlyChess fixed checkpoint PUCT pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "PUCT"]
+[Black "two-ply"]
+[Result "1-0"]
+[FEN "r2q1rk1/pp2ppbp/3p1np1/4n1B1/2P5/2NBP2P/PP3PP1/R2QK2R b KQ - 2 12"]
+[SetUp "1"]
+[TimeControl "2+0.03"]
+[Termination "checkmate"]
+
+12... Nxd3+ 13. Qxd3 Qa5 14. Bh4 g5 15. Bg3 d5 16. cxd5 Rac8 17. O-O-O Qb4 18. a3 Qa5 19. Be5 Nxd5 20. Qxd5 Qxd5 21. Rxd5 Bxe5 22. Rxe5 Rc4 23. Rxe7 Rc5 24. Rxb7 a5 25. b4 Rxc3+ 26. Kb2 axb4 27. axb4 Rc4 28. Kb3 Re4 29. f3 Rxe3+ 30. Kb2 Re2+ 31. Kc1 Rxg2 32. Re7 Rc8+ 33. Kb1 Rgc2 34. b5 R2c3 35. Kb2 Rxf3 36. h4 Rf2+ 37. Ka3 Rc3+ 38. Kb4 gxh4 39. Kxc3 Rf3+ 40. Kb2 Rf2+ 41. Kb3 Rf3+ 42. Kb2 Rf2+ 43. Kb3 Rf3+ 44. Kb2 Rf2+ 45. Kb3 Rf3+ 46. Kb2 Rf2+ 47. Kb3 Rf3+ 48. Kc2 Rf2+ 49. Kc3 Rf3+ 50. Kc2 Rf2+ 51. Kc3 Rf3+ 52. Kc2 Rf2+ 53. Kc3 Rf3+ 54. Kc2 Rf2+ 55. Kd3 Rf3+ 56. Ke4 Rf6 57. Rxh4 Kg7 58. Rg4+ Kh6 59. Rh4+ Kg7 60. Rg4+ Kh6 61. Rh4+ Kg7 62. Rg4+ Kh6 63. Rh4+ Kg7 64. Rg4+ Kh6 65. Rg8 Rf2 66. b6 f5+ 67. Ke3 Rc2 68. Re6+ Kh5 69. b7 Rc3+ 70. Kd2 f4 71. Kxc3 f3 72. b8=Q f2 73. Qh2# 1-0
+
+[Event "FlyChess fixed checkpoint PUCT pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "two-ply"]
+[Black "PUCT"]
+[Result "1/2-1/2"]
+[FEN "r2q1rk1/pp2ppbp/3p1np1/4n1B1/2P5/2NBP2P/PP3PP1/R2QK2R b KQ - 2 12"]
+[SetUp "1"]
+[TimeControl "2+0.03"]
+[Termination "fivefold_repetition"]
+
+12... Nxd3+ 13. Qxd3 Rc8 14. Bxf6 Bxf6 15. Nd5 Bxb2 16. Rd1 Qa5+ 17. Kf1 Qxa2 18. Nxe7+ Kg7 19. Nxc8 Rxc8 20. Qxd6 Qxc4+ 21. Kg1 Rc6 22. Qd7 Rc7 23. Qd8 Rc8 24. Qd7 Rc7 25. Qd8 Rc8 26. Qd7 Rc7 27. Qd8 Rc8 28. Qd7 Rc7 29. Qd8 Rc8 30. Qd7 Rc7 1/2-1/2
+
+[Event "FlyChess fixed checkpoint PUCT pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "PUCT"]
+[Black "two-ply"]
+[Result "1-0"]
+[FEN "1r4k1/4Bpp1/p6p/1pN1R3/8/P3RP1P/r1b3PK/8 b - - 6 32"]
+[SetUp "1"]
+[TimeControl "2+0.03"]
+[Termination "checkmate"]
+
+32... Rc8 33. Nxa6 Ra1 34. Rxb5 Rf1 35. Nb4 Ba4 36. Rh5 Rc7 37. Nd5 Rc2 38. Rh4 Bb5 39. a4 Bc6 40. Nb4 Rcf2 41. Nxc6 Rc2 42. Nd4 Rc4 43. Nf5 Rxh4 44. Bxh4 f6 45. Ne7+ Kh8 46. Ng6+ Kg8 47. Ne7+ Kh8 48. Ng6+ Kg8 49. Ne7+ Kh8 50. Ng6+ Kg8 51. Ne7+ Kh8 52. Ng6+ Kg8 53. Re8+ Kf7 54. Rf8+ Kxg6 55. a5 Kf5 56. g4+ Ke6 57. Re8+ Kd5 58. Rd8+ Ke6 59. Re8+ Kd5 60. Rd8+ Ke6 61. Re8+ Kd5 62. Rd8+ Ke6 63. Re8+ Kd5 64. Rd8+ Ke6 65. Kg2 Rc1 66. Re8+ Kd5 67. Rd8+ Ke5 68. Bg3+ Ke6 69. Rd6+ Kf7 70. Rd7+ Ke6 71. Rd6+ Kf7 72. Rd7+ Ke6 73. Rd6+ Kf7 74. Rd7+ Ke6 75. Rd6+ Kf7 76. Rd7+ Ke6 77. Rxg7 Rc2+ 78. Kg1 Rc1+ 79. Kg2 Rc2+ 80. Kg1 Rc1+ 81. Kg2 Rc2+ 82. Kg1 Rc1+ 83. Kg2 Rc2+ 84. Kg1 Rc1+ 85. Kf2 Rc2+ 86. Ke3 Kd5 87. Rd7+ Ke6 88. Rd6+ Kf7 89. Rd7+ Ke8 90. Rh7 Rc3+ 91. Kd4 Rxf3 92. Rh8+ Kf7 93. Rh7+ Ke8 94. Rh8+ Kf7 95. Rh7+ Ke8 96. Rh8+ Kf7 97. Rh7+ Ke8 98. Rh8+ Kf7 99. Rxh6 Rxg3 100. Rh7+ Ke8 101. Rh8+ Ke7 102. Rh7+ Kd8 103. Rh8+ Ke7 104. Rh7+ Kd8 105. Rh8+ Ke7 106. Rh7+ Kd8 107. Rh8+ Ke7 108. Rh7+ Kd8 109. a6 Ke8 110. Rh8+ Ke7 111. Rh7+ Kd8 112. Rh8+ Ke7 113. Rh7+ Kd8 114. Rh8+ Ke7 115. Rh7+ Kd8 116. Rh8+ Ke7 117. Rh7+ Kd8 118. a7 Rb3 119. a8=Q+ Rb8 120. Qxb8# 1-0
+
+[Event "FlyChess fixed checkpoint PUCT pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "two-ply"]
+[Black "PUCT"]
+[Result "1-0"]
+[FEN "1r4k1/4Bpp1/p6p/1pN1R3/8/P3RP1P/r1b3PK/8 b - - 6 32"]
+[SetUp "1"]
+[TimeControl "2+0.03"]
+[Termination "checkmate"]
+
+32... f6 33. Rh5 Bg6 34. Rd5 Rxg2+ 35. Kxg2 Bf7 36. Rf5 g6 37. Rxf6 Bd5 38. Rxg6+ Kf7 39. Rxh6 Rg8+ 40. Kh2 Kg7 41. Rxa6 Rc8 42. Bf6+ Kf7 43. Re7+ Kg6 44. Rg7+ Kh6 45. Nd7 Bxf3 46. Ne5 Rc2+ 47. Kg3 Bg2 48. Ng4+ Kh5 49. Rg5# 1-0
+
+[Event "FlyChess fixed checkpoint PUCT pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "PUCT"]
+[Black "two-ply"]
+[Result "*"]
+[FEN "1r4k1/4Bpp1/p6p/1pN1R3/8/P3RP1P/r1b3PK/8 b - - 6 32"]
+[SetUp "1"]
+[TimeControl "2+0.03"]
+[Termination "ply_cap"]
+
+32... Ra1 33. Nxa6 Rb6 34. Nb4 Bg6 35. Nd5 Rc6 36. Nb4 Rc4 37. Rxb5 Rf1 38. Rb8+ Kh7 39. Nd5 f5 40. Nb6 Rf4 41. Nd5 Ra4 42. Nc3 Rc4 43. Nd5 Bf7 44. Nb6 Rf4 45. Kg3 Rd4 46. Rf8 f4+ 47. Kh2 fxe3 48. Rxf7 Kg8 49. Rf8+ Kh7 50. Nc8 Kg6 51. Nd6 Rdd1 52. Nf5 Rh1+ 53. Kg3 Rhf1 54. Nxe3 Rd7 55. Nxf1 Rxe7 56. Nd2 Kh5 57. Rf5+ Kg6 58. Rf8 Kh5 59. Rf5+ Kg6 60. Rf8 Kh5 61. Rf5+ Kg6 62. Rf8 Kh5 63. Rf5+ Kg6 64. Rf4 h5 65. Kh4 Kh6 66. g4 g5+ 67. Kg3 gxf4+ 68. Kxf4 Rf7+ 69. Ke5 hxg4 70. hxg4 Kg5 71. Ne4+ Kh6 72. f4 Kh7 73. Ng5+ Kh6 74. Nxf7+ Kh7 75. Ng5+ Kh6 76. Nf7+ Kh7 77. Ng5+ Kh6 78. Nf7+ Kh7 79. Ng5+ Kh6 80. Nf7+ Kh7 81. Ng5+ Kh6 82. f5 Kxg5 83. f6 Kxg4 84. f7 Kg3 85. f8=Q Kh2 86. Qf2+ Kh1 87. Qf1+ Kh2 88. Qf2+ Kh1 89. Qf1+ Kh2 90. Qf2+ Kh1 91. Qf1+ Kh2 92. Qf2+ Kh1 93. Qf1+ Kh2 94. Qf4+ Kg2 95. Qe4+ Kg3 96. Qf4+ Kg2 97. Qe4+ Kg3 98. Qf4+ Kg2 99. Qe4+ Kg3 100. Qf4+ Kg2 101. Qe4+ Kg3 102. Qe3+ Kg2 103. Qe2+ Kg3 104. Qe1+ Kg2 105. Qd2+ Kg3 106. Qe1+ Kg2 107. Qd2+ Kg3 108. Qe1+ Kg2 109. Qd2+ Kg3 110. Qe1+ Kg2 111. Qd2+ Kg3 112. Qg5+ Kh2 113. Qh4+ Kg2 114. Qg4+ Kf1 115. Qd1+ Kg2 116. Qg4+ Kf1 117. Qd1+ Kg2 118. Qg4+ Kf1 119. Qd1+ Kg2 120. Qg4+ Kf1 121. Qd1+ Kg2 122. Qe2+ *
+
+[Event "FlyChess fixed checkpoint PUCT pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "two-ply"]
+[Black "PUCT"]
+[Result "1/2-1/2"]
+[FEN "1r4k1/4Bpp1/p6p/1pN1R3/8/P3RP1P/r1b3PK/8 b - - 6 32"]
+[SetUp "1"]
+[TimeControl "2+0.03"]
+[Termination "fivefold_repetition"]
+
+32... f6 33. Rh5 Kf7 34. Nxa6 Re8 35. Rxb5 Rxe7 36. Rxe7+ Kxe7 37. Rb7+ Kd6 38. Rxg7 Rxa3 39. Nb4 Bf5 40. Kg3 Rb3 41. Na6 Bd3 42. Nc7 Rb2 43. Ne8+ Ke6 44. Nc7+ Kd6 45. Ne8+ Ke6 46. Nc7+ Kd6 47. Ne8+ Ke6 48. Nc7+ Kd6 49. Ne8+ Ke6 50. f4 f5 51. Nc7+ Kf6 52. Ne8+ Ke6 53. Nc7+ Kf6 54. Ne8+ Ke6 55. Nc7+ Kf6 56. Ne8+ Ke6 57. Nc7+ Kf6 58. Ne8+ Ke6 1/2-1/2
+
+[Event "FlyChess fixed checkpoint PUCT pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "PUCT"]
+[Black "two-ply"]
+[Result "0-1"]
+[FEN "r2q1rk1/ppp2pp1/2np1n1p/4p3/2B1P3/3PNP1P/PPPQ1P2/R3K2R b KQ - 0 11"]
+[SetUp "1"]
+[TimeControl "2+0.03"]
+[Termination "checkmate"]
+
+11... Nd4 12. O-O-O Nxf3 13. Qe2 Nh4 14. d4 Nxe4 15. dxe5 Qg5 16. exd6 cxd6 17. Rd5 Qg6 18. f3 Ng3 19. Qd3 Qxd3 20. Bxd3 Nxh1 21. Rxd6 Ng3 22. Rxh6 gxh6 23. f4 Rad8 24. Bc4 Rfe8 25. Ng4 Re1# 0-1
+
+[Event "FlyChess fixed checkpoint PUCT pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "two-ply"]
+[Black "PUCT"]
+[Result "0-1"]
+[FEN "r2q1rk1/ppp2pp1/2np1n1p/4p3/2B1P3/3PNP1P/PPPQ1P2/R3K2R b KQ - 0 11"]
+[SetUp "1"]
+[TimeControl "2+0.03"]
+[Termination "checkmate"]
+
+11... Nd4 12. O-O Nxf3+ 13. Kh1 Nxd2 14. Rfe1 Nf3 15. Rf1 Nd2 16. Rfe1 Nf3 17. Rf1 Nd2 18. Rfe1 Nf3 19. Rec1 Nd2 20. Nf5 Nxc4 21. dxc4 Nxe4 22. f3 Nf2+ 23. Kg2 Qg5+ 24. Kxf2 Qxf5 25. h4 e4 26. Ke3 Qxf3+ 27. Kd2 Qf2+ 28. Kc3 Qe3+ 29. Kb4 Qd2+ 30. c3 Qxb2+ 31. Ka5 Qb6+ 32. Ka4 Qc6+ 33. Kb4 Qb6+ 34. Ka3 Qa5+ 35. Kb3 Qb6+ 36. Kc2 Qf2+ 37. Kb3 Qb6+ 38. Kc2 Qf2+ 39. Kb3 Qb6+ 40. Kc2 Qf2+ 41. Kb3 Qb6+ 42. Kc2 Qf2+ 43. Kb3 Qxh4 44. Rf1 Qh3 45. Rf2 e3 46. Rb2 Qe6 47. Rd1 e2 48. Rh1 e1=Q 49. Rxe1 Qxe1 50. a4 Qd1+ 51. Kb4 a5+ 52. Kb5 Qh5+ 53. c5 Qxc5# 0-1
+
+[Event "FlyChess fixed checkpoint PUCT pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "PUCT"]
+[Black "two-ply"]
+[Result "0-1"]
+[FEN "r2q1rk1/ppp2pp1/2np1n1p/4p3/2B1P3/3PNP1P/PPPQ1P2/R3K2R b KQ - 0 11"]
+[SetUp "1"]
+[TimeControl "2+0.03"]
+[Termination "checkmate"]
+
+11... a5 12. O-O-O Nd4 13. Qc3 Ne2+ 14. Kd2 Nxc3 15. bxc3 Qd7 16. d4 exd4 17. cxd4 b5 18. Bxb5 Qxb5 19. c4 Qb4+ 20. Kc2 Qa4+ 21. Kb2 Qb4+ 22. Kc2 Qa4+ 23. Kb2 Qb4+ 24. Kc2 Qa4+ 25. Kb2 Qb4+ 26. Kc2 Qa4+ 27. Kb2 Rfb8+ 28. Kc3 Qxa2 29. e5 Rb3# 0-1
+
+[Event "FlyChess fixed checkpoint PUCT pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "two-ply"]
+[Black "PUCT"]
+[Result "0-1"]
+[FEN "r2q1rk1/ppp2pp1/2np1n1p/4p3/2B1P3/3PNP1P/PPPQ1P2/R3K2R b KQ - 0 11"]
+[SetUp "1"]
+[TimeControl "2+0.03"]
+[Termination "checkmate"]
+
+11... Nd4 12. c3 Nxf3+ 13. Kd1 Nxd2 14. Kxd2 d5 15. exd5 Nxd5 16. Nxd5 Qg5+ 17. Kc2 c6 18. Nc7 Rad8 19. h4 Qg2 20. Rhd1 Qxf2+ 21. Kb3 Qb6+ 22. Kc2 Qxc7 23. h5 b5 24. Bb3 c5 25. d4 cxd4 26. c4 bxc4 27. Ba4 d3+ 28. Kc3 Qa5+ 29. Kxc4 Qxa4+ 30. Kc3 Qa5+ 31. Kb3 Qb5+ 32. Kc3 Qa5+ 33. Kb3 Qb5+ 34. Kc3 Qa5+ 35. Kb3 Qb5+ 36. Kc3 Qa5+ 37. Kb3 Qd5+ 38. Ka4 Qc6+ 39. Kb4 Qb6+ 40. Kc3 Qc5+ 41. Kb3 Qc2+ 42. Kb4 Qxb2+ 43. Ka5 Qa3+ 44. Kb5 Qb2+ 45. Kc4 Qc2+ 46. Kb4 Qb2+ 47. Ka5 Qa3+ 48. Kb5 Qb2+ 49. Kc4 Qc2+ 50. Kb4 Qb2+ 51. Ka5 Qa3+ 52. Kb5 Qb2+ 53. Kc4 Qc2+ 54. Kb4 Qb2+ 55. Ka5 Qa3+ 56. Kb5 a6+ 57. Kc6 Qd6+ 58. Kb7 Rd7# 0-1
+
+[Event "FlyChess fixed checkpoint PUCT pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "PUCT"]
+[Black "two-ply"]
+[Result "1/2-1/2"]
+[FEN "r4r2/pbqn1pbk/3p1npp/1p1pp3/4P3/P1NBBN1P/1PPQ1PP1/R4RK1 w - - 0 15"]
+[SetUp "1"]
+[TimeControl "2+0.03"]
+[Termination "fivefold_repetition"]
+
+15. Nxb5 Qc6 16. Nxa7 Qc7 17. Nb5 Qc6 18. exd5 Nxd5 19. Na7 Qc7 20. Nb5 Qc6 21. Na7 Qc7 22. Nb5 Qc6 23. Na7 Qc7 24. Nb5 Qc6 25. Na7 Qc7 26. Nb5 Qc6 1/2-1/2
+
+[Event "FlyChess fixed checkpoint PUCT pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "two-ply"]
+[Black "PUCT"]
+[Result "0-1"]
+[FEN "r4r2/pbqn1pbk/3p1npp/1p1pp3/4P3/P1NBBN1P/1PPQ1PP1/R4RK1 w - - 0 15"]
+[SetUp "1"]
+[TimeControl "2+0.03"]
+[Termination "checkmate"]
+
+15. Nxb5 Qc6 16. exd5 Qxd5 17. Nxa7 e4 18. Nb5 exf3 19. gxf3 Qxf3 20. Nxd6 Qh1# 0-1
+
+[Event "FlyChess fixed checkpoint PUCT pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "PUCT"]
+[Black "two-ply"]
+[Result "1/2-1/2"]
+[FEN "r4r2/pbqn1pbk/3p1npp/1p1pp3/4P3/P1NBBN1P/1PPQ1PP1/R4RK1 w - - 0 15"]
+[SetUp "1"]
+[TimeControl "2+0.03"]
+[Termination "fivefold_repetition"]
+
+15. Nxb5 Qc6 16. Nxa7 Qc7 17. Nb5 Qc6 18. exd5 Nxd5 19. Na7 Qc7 20. Nb5 Qc6 21. Na7 Qc7 22. Nb5 Qc6 23. Na7 Qc7 24. Nb5 Qc6 25. Na7 Qc7 26. Nb5 Qc6 1/2-1/2
+
+[Event "FlyChess fixed checkpoint PUCT pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "two-ply"]
+[Black "PUCT"]
+[Result "0-1"]
+[FEN "r4r2/pbqn1pbk/3p1npp/1p1pp3/4P3/P1NBBN1P/1PPQ1PP1/R4RK1 w - - 0 15"]
+[SetUp "1"]
+[TimeControl "2+0.03"]
+[Termination "checkmate"]
+
+15. Nxb5 Qc6 16. exd5 Qxd5 17. Nxa7 e4 18. Nb5 exf3 19. gxf3 Qxf3 20. Nxd6 Qh1# 0-1
